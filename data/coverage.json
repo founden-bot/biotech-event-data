@@ -1,0 +1,6190 @@
+{
+  "source": "NewScience",
+  "page": "https://newscience.ac/biotech-event-data",
+  "total": 559,
+  "companies": [
+    {
+      "ticker": "AZN",
+      "cik": 901832,
+      "company": "AstraZeneca",
+      "events": 80,
+      "coming": 46,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "trial_stopped",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "NVS",
+      "cik": 1114448,
+      "company": "Novartis",
+      "events": 64,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "trial_stopped",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "MRK",
+      "cik": 310158,
+      "company": "Merck",
+      "events": 59,
+      "coming": 6,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "trial_stopped",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "JNJ",
+      "cik": 200406,
+      "company": "Johnson & Johnson",
+      "events": 55,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_stopped",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "PFE",
+      "cik": 78003,
+      "company": "Pfizer",
+      "events": 54,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "licensing_deal",
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "SNY",
+      "cik": 1121404,
+      "company": "Sanofi",
+      "events": 49,
+      "coming": 8,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "trial_stopped",
+        "conference_talk",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "BMY",
+      "cik": 14272,
+      "company": "Bristol Myers Squibb",
+      "events": 48,
+      "coming": 4,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_stopped",
+        "trial_result",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "LLY",
+      "cik": 59478,
+      "company": "Eli Lilly",
+      "events": 44,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "GSK",
+      "cik": 1131399,
+      "company": "GSK",
+      "events": 42,
+      "coming": 7,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "trial_stopped",
+        "conference_talk",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "AMGN",
+      "cik": 318154,
+      "company": "Amgen",
+      "events": 28,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "GILD",
+      "cik": 882095,
+      "company": "Gilead Sciences",
+      "events": 26,
+      "coming": 5,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_stopped",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "NVO",
+      "cik": 353278,
+      "company": "Novo Nordisk",
+      "events": 25,
+      "coming": 8,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "trial_stopped",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "REGN",
+      "cik": 872589,
+      "company": "Regeneron",
+      "events": 21,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "trial_stopped",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "ABBV",
+      "cik": 1551152,
+      "company": "AbbVie",
+      "events": 20,
+      "coming": 4,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_stopped",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "TAK",
+      "cik": 1395064,
+      "company": "Takeda",
+      "events": 15,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_stopped",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "ABT",
+      "cik": 1800,
+      "company": "Abbott",
+      "events": 14,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "VRTX",
+      "cik": 875320,
+      "company": "Vertex Pharmaceuticals",
+      "events": 14,
+      "coming": 6,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "conference_talk",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "BIIB",
+      "cik": 875045,
+      "company": "Biogen",
+      "events": 13,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "conference_talk",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "GLUE",
+      "cik": 1826457,
+      "company": "Monte Rosa Therapeutics",
+      "events": 13,
+      "coming": 8,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RDY",
+      "cik": 1135951,
+      "company": "Dr. Reddy\u2019s Laboratories",
+      "events": 13,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "BMRN",
+      "cik": 1048477,
+      "company": "BioMarin Pharmaceutical",
+      "events": 12,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "trial_stopped",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "RARE",
+      "cik": 1515673,
+      "company": "Ultragenyx",
+      "events": 11,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result",
+        "trial_stopped",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "VSTM",
+      "cik": 1526119,
+      "company": "Verastem",
+      "events": 11,
+      "coming": 9,
+      "kinds": [
+        "fda_decision",
+        "conference_talk",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ADRX",
+      "cik": 1802369,
+      "company": "ADARx Pharmaceuticals",
+      "events": 10,
+      "coming": 9,
+      "kinds": [
+        "share_listing",
+        "conference_talk",
+        "lockup_end",
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "EIKN",
+      "cik": 1861123,
+      "company": "Eikon Therapeutics",
+      "events": 10,
+      "coming": 3,
+      "kinds": [
+        "share_listing",
+        "trial_result",
+        "lockup_end",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RXRX",
+      "cik": 1601830,
+      "company": "Recursion Pharmaceuticals",
+      "events": 10,
+      "coming": 3,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ARGX",
+      "cik": 1697862,
+      "company": "argenx",
+      "events": 9,
+      "coming": 4,
+      "kinds": [
+        "fda_decision",
+        "trial_stopped",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "INCY",
+      "cik": 879169,
+      "company": "Incyte",
+      "events": 9,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_stopped",
+        "trial_result",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "KYMR",
+      "cik": 1815442,
+      "company": "Kymera Therapeutics",
+      "events": 9,
+      "coming": 3,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AXSM",
+      "cik": 1579428,
+      "company": "Axsome Therapeutics",
+      "events": 8,
+      "coming": 8,
+      "kinds": [
+        "trial_result_due",
+        "fda_decision",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "BBIO",
+      "cik": 1743881,
+      "company": "BridgeBio",
+      "events": 8,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "BEAM",
+      "cik": 1745999,
+      "company": "Beam Therapeutics",
+      "events": 8,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "CORT",
+      "cik": 1088856,
+      "company": "Corcept Therapeutics",
+      "events": 8,
+      "coming": 6,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "trial_start_due",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "EVMN",
+      "cik": 2044725,
+      "company": "Evommune",
+      "events": 8,
+      "coming": 7,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IONS",
+      "cik": 874015,
+      "company": "Ionis Pharmaceuticals",
+      "events": 8,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "NRIX",
+      "cik": 1549595,
+      "company": "Nurix Therapeutics",
+      "events": 8,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "licensing_deal",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "NTLA",
+      "cik": 1652130,
+      "company": "Intellia Therapeutics",
+      "events": 8,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TEVA",
+      "cik": 818686,
+      "company": "Teva",
+      "events": 8,
+      "coming": 1,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "ANRO",
+      "cik": 1999480,
+      "company": "Alto Neuroscience",
+      "events": 7,
+      "coming": 6,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ARCT",
+      "cik": 1768224,
+      "company": "Arcturus Therapeutics",
+      "events": 7,
+      "coming": 4,
+      "kinds": [
+        "trial_result",
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "GENB",
+      "cik": 2100782,
+      "company": "Generate:Biomedicines",
+      "events": 7,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "share_listing",
+        "lockup_end",
+        "conference_talk",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "JAZZ",
+      "cik": 1232524,
+      "company": "Jazz Pharmaceuticals",
+      "events": 7,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "LTRN",
+      "cik": 1763950,
+      "company": "Lantern Pharma",
+      "events": 7,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ODTX",
+      "cik": 1882782,
+      "company": "Odyssey Therapeutics",
+      "events": 7,
+      "coming": 4,
+      "kinds": [
+        "share_listing",
+        "trial_result",
+        "lockup_end",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PRAX",
+      "cik": 1689548,
+      "company": "Praxis Precision Medicines",
+      "events": 7,
+      "coming": 4,
+      "kinds": [
+        "trial_result",
+        "fda_refusal_letter",
+        "fda_decision",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RHHBY",
+      "cik": null,
+      "company": "Roche",
+      "events": 7,
+      "coming": 3,
+      "kinds": [
+        "trial_stopped",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "RLAY",
+      "cik": 1812364,
+      "company": "Relay Therapeutics",
+      "events": 7,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SRPT",
+      "cik": 873303,
+      "company": "Sarepta Therapeutics",
+      "events": 7,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "UTHR",
+      "cik": 1082554,
+      "company": "United Therapeutics",
+      "events": 7,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "WVE",
+      "cik": 1631574,
+      "company": "Wave Life Sciences",
+      "events": 7,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ACAD",
+      "cik": 1070494,
+      "company": "Acadia Pharmaceuticals",
+      "events": 6,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "conference_talk",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ALNY",
+      "cik": 1178670,
+      "company": "Alnylam Pharmaceuticals",
+      "events": 6,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ALVO",
+      "cik": 1898416,
+      "company": "Alvotech",
+      "events": 6,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "BHC",
+      "cik": 885590,
+      "company": "Bausch Health",
+      "events": 6,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "BRVE",
+      "cik": 2131524,
+      "company": "Braveheart Bio",
+      "events": 6,
+      "coming": 5,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CABA",
+      "cik": 1759138,
+      "company": "Cabaletta Bio",
+      "events": 6,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CCCC",
+      "cik": 1662579,
+      "company": "C4 Therapeutics",
+      "events": 6,
+      "coming": 3,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CRSP",
+      "cik": 1674416,
+      "company": "CRISPR Therapeutics",
+      "events": 6,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "CTY",
+      "cik": 2143850,
+      "company": "City Therapeutics",
+      "events": 6,
+      "coming": 5,
+      "kinds": [
+        "share_listing",
+        "trial_start_due",
+        "lockup_end",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DNLI",
+      "cik": 1714899,
+      "company": "Denali Therapeutics",
+      "events": 6,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "EYPT",
+      "cik": 1314102,
+      "company": "EyePoint",
+      "events": 6,
+      "coming": 4,
+      "kinds": [
+        "trial_result",
+        "conference_talk",
+        "cash_until",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "FDMT",
+      "cik": 1650648,
+      "company": "4D Molecular Therapeutics",
+      "events": 6,
+      "coming": 4,
+      "kinds": [
+        "trial_result",
+        "conference_talk",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "GMAB",
+      "cik": 1434265,
+      "company": "Genmab",
+      "events": 6,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "GPCR",
+      "cik": 1888886,
+      "company": "Structure Therapeutics",
+      "events": 6,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IAM",
+      "cik": 1997038,
+      "company": "Iambic Therapeutics",
+      "events": 6,
+      "coming": 3,
+      "kinds": [
+        "trial_result",
+        "share_listing",
+        "trial_start_due",
+        "lockup_end"
+      ]
+    },
+    {
+      "ticker": "IRON",
+      "cik": 1816736,
+      "company": "Disc Medicine",
+      "events": 6,
+      "coming": 5,
+      "kinds": [
+        "fda_refusal_letter",
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "KLRA",
+      "cik": 2096997,
+      "company": "Kailera Therapeutics",
+      "events": 6,
+      "coming": 4,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RCKT",
+      "cik": 1281895,
+      "company": "Rocket Pharmaceuticals",
+      "events": 6,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SNDX",
+      "cik": 1395937,
+      "company": "Syndax Pharmaceuticals",
+      "events": 6,
+      "coming": 4,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "trial_result_due",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "TNGX",
+      "cik": 1819133,
+      "company": "Tango Therapeutics",
+      "events": 6,
+      "coming": 3,
+      "kinds": [
+        "trial_result",
+        "conference_talk",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "VIR",
+      "cik": 1706431,
+      "company": "Vir Biotechnology",
+      "events": 6,
+      "coming": 4,
+      "kinds": [
+        "licensing_deal",
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "VNDA",
+      "cik": 1347178,
+      "company": "Vanda Pharmaceuticals",
+      "events": 6,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "VRCA",
+      "cik": 1660334,
+      "company": "Verrica Pharmaceuticals",
+      "events": 6,
+      "coming": 3,
+      "kinds": [
+        "fda_refusal_letter",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "XENE",
+      "cik": 1582313,
+      "company": "Xenon Pharmaceuticals",
+      "events": 6,
+      "coming": 5,
+      "kinds": [
+        "trial_stopped",
+        "trial_start_due",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AKBA",
+      "cik": 1517022,
+      "company": "Akebia Therapeutics",
+      "events": 5,
+      "coming": 3,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "exchange_notice",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AVLN",
+      "cik": 1540171,
+      "company": "Avalyn Pharma",
+      "events": 5,
+      "coming": 3,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BDTX",
+      "cik": 1701541,
+      "company": "Black Diamond Therapeutics",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BMEA",
+      "cik": 1840439,
+      "company": "Biomea Fusion",
+      "events": 5,
+      "coming": 5,
+      "kinds": [
+        "trial_result_due",
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CGEM",
+      "cik": 1789972,
+      "company": "Cullinan Therapeutics",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CRMD",
+      "cik": 1410098,
+      "company": "CorMedix",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CRVO",
+      "cik": 1053691,
+      "company": "CervoMed",
+      "events": 5,
+      "coming": 5,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DFTX",
+      "cik": 1813814,
+      "company": "Definium Therapeutics",
+      "events": 5,
+      "coming": 5,
+      "kinds": [
+        "conference_talk",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DTIL",
+      "cik": 1357874,
+      "company": "Precision BioSciences",
+      "events": 5,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "EDIT",
+      "cik": 1650664,
+      "company": "Editas Medicine",
+      "events": 5,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ENTA",
+      "cik": 1177648,
+      "company": "Enanta Pharmaceuticals",
+      "events": 5,
+      "coming": 5,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ETON",
+      "cik": 1710340,
+      "company": "Eton",
+      "events": 5,
+      "coming": 5,
+      "kinds": [
+        "trial_start_due",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "IMVT",
+      "cik": 1764013,
+      "company": "Immunovant",
+      "events": 5,
+      "coming": 3,
+      "kinds": [
+        "trial_result",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "INSM",
+      "cik": 1104506,
+      "company": "Insmed",
+      "events": 5,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "takeover"
+      ]
+    },
+    {
+      "ticker": "IRD",
+      "cik": 1228627,
+      "company": "Opus Genetics",
+      "events": 5,
+      "coming": 4,
+      "kinds": [
+        "fda_decision",
+        "conference_talk",
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "KARD",
+      "cik": 2123613,
+      "company": "Kardigan",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "share_listing",
+        "lockup_end",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "KRYS",
+      "cik": 1711279,
+      "company": "Krystal Biotech",
+      "events": 5,
+      "coming": 5,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "KURA",
+      "cik": 1422143,
+      "company": "Kura Oncology",
+      "events": 5,
+      "coming": 4,
+      "kinds": [
+        "fda_decision",
+        "conference_talk",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "KYTX",
+      "cik": 1994702,
+      "company": "Kyverna Therapeutics",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "LTGO",
+      "cik": 2056611,
+      "company": "Latigo Biotherapeutics",
+      "events": 5,
+      "coming": 4,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MAZE",
+      "cik": 1842295,
+      "company": "Maze Therapeutics",
+      "events": 5,
+      "coming": 5,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "NAMS",
+      "cik": 1936258,
+      "company": "NewAmsterdam Pharma",
+      "events": 5,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "NBIX",
+      "cik": 914475,
+      "company": "Neurocrine Biosciences",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "OMER",
+      "cik": 1285819,
+      "company": "Omeros",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "trial_stopped",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ONC",
+      "cik": 1651308,
+      "company": "BeOne Medicines",
+      "events": 5,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_stopped",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "PBLS",
+      "cik": 1657677,
+      "company": "Parabilis Medicines",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "licensing_deal",
+        "share_listing",
+        "lockup_end",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PRQR",
+      "cik": 1612940,
+      "company": "ProQR",
+      "events": 5,
+      "coming": 5,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RYTM",
+      "cik": 1649904,
+      "company": "Rhythm Pharmaceuticals",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "takeover",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SPTX",
+      "cik": 2042347,
+      "company": "Seaport Therapeutics",
+      "events": 5,
+      "coming": 3,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TLX",
+      "cik": 2007191,
+      "company": "Telix Pharmaceuticals",
+      "events": 5,
+      "coming": 2,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "conference_talk",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ABCL",
+      "cik": 1703057,
+      "company": "AbCellera Biologics",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ABSI",
+      "cik": 1672688,
+      "company": "Absci",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "ACRS",
+      "cik": 1557746,
+      "company": "Aclaris Therapeutics",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ALKS",
+      "cik": 1520262,
+      "company": "Alkermes",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ANTX",
+      "cik": 1880438,
+      "company": "AN2 Therapeutics",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "APMD",
+      "cik": 1745648,
+      "company": "Apnimed",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ARDX",
+      "cik": 1437402,
+      "company": "Ardelyx",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "conference_talk",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ARWR",
+      "cik": 879407,
+      "company": "Arrowhead Pharmaceuticals",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "ASND",
+      "cik": 1612042,
+      "company": "Ascendis Pharma",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "AVTX",
+      "cik": 1534120,
+      "company": "Avalo",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BCYC",
+      "cik": 1761612,
+      "company": "Bicycle Therapeutics",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BHVN",
+      "cik": 1935979,
+      "company": "Biohaven",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "licensing_deal",
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "BIOA",
+      "cik": 1709941,
+      "company": "BioAge Labs",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BLSM",
+      "cik": 1839970,
+      "company": "BlossomHill Therapeutics",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CELC",
+      "cik": 1603454,
+      "company": "Celcuity",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "COAG",
+      "cik": 2114044,
+      "company": "Hemab Therapeutics Holdings",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "conference_talk",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "COGT",
+      "cik": 1622229,
+      "company": "Cogent Biosciences",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CYTK",
+      "cik": 1061983,
+      "company": "Cytokinetics",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "licensing_deal",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "DNTH",
+      "cik": 1690585,
+      "company": "Dianthus",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ELVN",
+      "cik": 1672619,
+      "company": "Enliven Therapeutics",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ETRA",
+      "cik": 2088082,
+      "company": "Electra Therapeutics",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "EXEL",
+      "cik": 939767,
+      "company": "Exelixis",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_result",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "GRAL",
+      "cik": 1699031,
+      "company": "GRAIL",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "IBRX",
+      "cik": 1326110,
+      "company": "ImmunityBio",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_stopped",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "LXRX",
+      "cik": 1062822,
+      "company": "Lexicon Pharmaceuticals",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "MANE",
+      "cik": 1827635,
+      "company": "Veradermics",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MDGL",
+      "cik": 1157601,
+      "company": "Madrigal Pharmaceuticals",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "conference_talk",
+        "trial_start_due",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "MIRM",
+      "cik": 1759425,
+      "company": "Mirum Pharmaceuticals",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "MIST",
+      "cik": 1408443,
+      "company": "Milestone Pharmaceuticals",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MLTX",
+      "cik": 1821586,
+      "company": "MoonLake",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_result_due",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "OCGN",
+      "cik": 1372299,
+      "company": "Ocugen",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_result_due",
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "OTLK",
+      "cik": 1649989,
+      "company": "Outlook Therapeutics",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "PTCT",
+      "cik": 1070081,
+      "company": "PTC Therapeutics",
+      "events": 4,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter",
+        "trial_stopped",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "PTGX",
+      "cik": 1377121,
+      "company": "Protagonist",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "SANA",
+      "cik": 1770121,
+      "company": "Sana Biotechnology",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SCYX",
+      "cik": 1178253,
+      "company": "Scynexis",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TARS",
+      "cik": 1819790,
+      "company": "Tarsus Pharmaceuticals",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "TECX",
+      "cik": 1681087,
+      "company": "Tectonic Therapeutic",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TGTX",
+      "cik": 1001316,
+      "company": "TG Therapeutics",
+      "events": 4,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "TRVI",
+      "cik": 1563880,
+      "company": "Trevi",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TRXB",
+      "cik": 2139097,
+      "company": "TRex Bio",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "UPB",
+      "cik": 2022626,
+      "company": "Upstream Bio",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_start_due",
+        "cash_until",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "VOGX",
+      "cik": 1903784,
+      "company": "Vogenx",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_start_due",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ZBIO",
+      "cik": 1953926,
+      "company": "Zenas BioPharma",
+      "events": 4,
+      "coming": 3,
+      "kinds": [
+        "trial_result",
+        "fda_decision",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ZLAB",
+      "cik": 1704292,
+      "company": "Zai Lab",
+      "events": 4,
+      "coming": 4,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ABOS",
+      "cik": 1576885,
+      "company": "Acumen Pharmaceuticals",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "cash_until",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "ACET",
+      "cik": 1720580,
+      "company": "Adicet Bio",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AGEN",
+      "cik": 1098972,
+      "company": "Agenus",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_stopped",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AGIO",
+      "cik": 1439222,
+      "company": "Agios Pharmaceuticals",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "AKTS",
+      "cik": 2035832,
+      "company": "Aktis Oncology",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ALDX",
+      "cik": 1341235,
+      "company": "Aldeyra Therapeutics",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "ALMS",
+      "cik": 1847367,
+      "company": "Alumis",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "cash_until",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "AMPH",
+      "cik": 1297184,
+      "company": "Amphastar Pharmaceuticals",
+      "events": 3,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "ARQT",
+      "cik": 1787306,
+      "company": "Arcutis Biotherapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ASPE",
+      "cik": 2124080,
+      "company": "Aspen Neuroscience",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ATYR",
+      "cik": 1339970,
+      "company": "aTyr Pharma",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AVIR",
+      "cik": 1593899,
+      "company": "Atea Pharmaceuticals",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BBTX",
+      "cik": 2044950,
+      "company": "Bambusa Therapeutics",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BCRX",
+      "cik": 882796,
+      "company": "BioCryst Pharmaceuticals",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "CALC",
+      "cik": 1534133,
+      "company": "CalciMedica",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CBIO",
+      "cik": 1253689,
+      "company": "Crescent",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CGTX",
+      "cik": 1455365,
+      "company": "Cognition Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "exchange_notice",
+        "cash_until",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "CHRS",
+      "cik": 1512762,
+      "company": "Coherus Oncology",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "exchange_notice",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "CLNN",
+      "cik": 1822791,
+      "company": "Clene",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "cash_until",
+        "fda_decision",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "CLYM",
+      "cik": 1768446,
+      "company": "Climb Bio",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CMPX",
+      "cik": 1738021,
+      "company": "Compass Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "exchange_notice",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CNTX",
+      "cik": 1842952,
+      "company": "Context Therapeutics",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_stopped",
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "COYA",
+      "cik": 1835022,
+      "company": "Coya Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CRDF",
+      "cik": 1213037,
+      "company": "Cardiff Oncology",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CRVS",
+      "cik": 1626971,
+      "company": "Corvus",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CTXR",
+      "cik": 1506251,
+      "company": "Citius Pharmaceuticals",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "fda_refusal_letter",
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DARE",
+      "cik": 1401914,
+      "company": "Dar\u00e9 Bioscience",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "exchange_notice",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "DBVT",
+      "cik": 1613780,
+      "company": "DBV Technologies",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DYN",
+      "cik": 1818794,
+      "company": "Dyne Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ELOX",
+      "cik": 1035354,
+      "company": "Eloxx Pharmaceuticals",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ENTX",
+      "cik": 1638097,
+      "company": "Entera",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "GOSS",
+      "cik": 1728117,
+      "company": "Gossamer Bio",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "exchange_notice",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "GYRE",
+      "cik": 1124105,
+      "company": "Gyre",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "HRMY",
+      "cik": 1802665,
+      "company": "Harmony Biosciences",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "IMMX",
+      "cik": 1873835,
+      "company": "Immix Biopharma",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IMRX",
+      "cik": 1790340,
+      "company": "Immuneering",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "INVA",
+      "cik": 1080014,
+      "company": "Innoviva",
+      "events": 3,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "IOVA",
+      "cik": 1425205,
+      "company": "Iovance Biotherapeutics",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_stopped",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IVA",
+      "cik": 1756594,
+      "company": "Inventiva",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "LBRX",
+      "cik": 1691082,
+      "company": "LB Pharmaceuticals",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "LGVN",
+      "cik": 1721484,
+      "company": "Longeveron",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice",
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "LYCA",
+      "cik": 1806540,
+      "company": "Lycia Therapeutics",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MBRX",
+      "cik": 1659617,
+      "company": "Moleculin Biotech",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "trial_result_due",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "MBX",
+      "cik": 1776111,
+      "company": "MBX Biosciences",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "conference_talk",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MGX",
+      "cik": 1785279,
+      "company": "Metagenomi Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "exchange_notice",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MLYS",
+      "cik": 1933414,
+      "company": "Mineralys Therapeutics",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MPLT",
+      "cik": 1770069,
+      "company": "MapLight Therapeutics",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MSLE",
+      "cik": 1421642,
+      "company": "Satellos",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "NMRA",
+      "cik": 1885522,
+      "company": "Neumora Therapeutics",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "NUVB",
+      "cik": 1811063,
+      "company": "Nuvation Bio",
+      "events": 3,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "licensing_deal"
+      ]
+    },
+    {
+      "ticker": "OCS",
+      "cik": 1953530,
+      "company": "Oculis",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "OCUL",
+      "cik": 1393434,
+      "company": "Ocular Therapeutix",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "OKUR",
+      "cik": 1637715,
+      "company": "OnKure",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ORKA",
+      "cik": 907654,
+      "company": "Oruka",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "OVID",
+      "cik": 1636651,
+      "company": "Ovid",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PALI",
+      "cik": 1357459,
+      "company": "Palisade Bio",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "conference_talk",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PRLD",
+      "cik": 1678660,
+      "company": "Prelude Therapeutics",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PTN",
+      "cik": 911216,
+      "company": "Palatin Technologies",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "PYPD",
+      "cik": 1611842,
+      "company": "PolyPid",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RAPP",
+      "cik": 2012593,
+      "company": "Rapport",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RGNX",
+      "cik": 1590877,
+      "company": "Regenxbio",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "trial_result",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "RNAC",
+      "cik": 1453687,
+      "company": "Cartesian Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RNTX",
+      "cik": 1420565,
+      "company": "Rein Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "exchange_notice",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RNXT",
+      "cik": 1574094,
+      "company": "RenovoRx",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "cash_until",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "RTSN",
+      "cik": 2002988,
+      "company": "Retension Pharmaceuticals",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "SABS",
+      "cik": 1833214,
+      "company": "SAB BIO",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "conference_talk",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SCTX",
+      "cik": 1853921,
+      "company": "Scribe Therapeutics",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SDGR",
+      "cik": 1490978,
+      "company": "Schrodinger",
+      "events": 3,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "SEPN",
+      "cik": 1984086,
+      "company": "Septerna",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "conference_talk",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SGP",
+      "cik": 1778922,
+      "company": "SpyGlass Pharma",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "share_listing",
+        "lockup_end",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SLDB",
+      "cik": 1707502,
+      "company": "Solid Biosciences",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SMMT",
+      "cik": 1599298,
+      "company": "Summit Therapeutics",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "SNTI",
+      "cik": 1854270,
+      "company": "Senti Biosciences",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "SYRE",
+      "cik": 1636282,
+      "company": "Spyre Therapeutics",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TCRX",
+      "cik": 1783328,
+      "company": "TScan Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "exchange_notice",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TNXP",
+      "cik": 1430306,
+      "company": "Tonix",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TRAX",
+      "cik": 2091349,
+      "company": "First Tracks Biotherapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "conference_talk",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "TTRX",
+      "cik": 2023016,
+      "company": "Turn Therapeutics",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "UNCY",
+      "cik": 1766140,
+      "company": "Unicycive Therapeutics",
+      "events": 3,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "VERA",
+      "cik": 1831828,
+      "company": "Vera Therapeutics",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "VKTX",
+      "cik": 1607678,
+      "company": "Viking Therapeutics",
+      "events": 3,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "VTGN",
+      "cik": 1411685,
+      "company": "Vistagen",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "XLO",
+      "cik": 1840233,
+      "company": "Xilio",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "XNCR",
+      "cik": 1326732,
+      "company": "Xencor",
+      "events": 3,
+      "coming": 3,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ZURA",
+      "cik": 1855644,
+      "company": "Zura Bio",
+      "events": 3,
+      "coming": 2,
+      "kinds": [
+        "trial_result",
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ABEO",
+      "cik": 318306,
+      "company": "Abeona Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ABVX",
+      "cik": 1956827,
+      "company": "Abivax",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ACIU",
+      "cik": 1651625,
+      "company": "AC Immune",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "licensing_deal",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ADCT",
+      "cik": 1771910,
+      "company": "ADC Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AEON",
+      "cik": 1837607,
+      "company": "AEON Biopharma",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AGMB",
+      "cik": 2020932,
+      "company": "AgomAb Therapeutics",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "share_listing",
+        "lockup_end"
+      ]
+    },
+    {
+      "ticker": "ALGS",
+      "cik": 1799448,
+      "company": "Aligos Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "cash_until",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ALXO",
+      "cik": 1810182,
+      "company": "ALX Oncology",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AMLX",
+      "cik": 1658551,
+      "company": "Amylyx Pharmaceuticals",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ANNX",
+      "cik": 1528115,
+      "company": "Annexon",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "APRE",
+      "cik": 1781983,
+      "company": "Aprea Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AQST",
+      "cik": 1398733,
+      "company": "Aquestive Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "ARVN",
+      "cik": 1655759,
+      "company": "Arvinas",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ASMB",
+      "cik": 1426800,
+      "company": "Assembly Bio",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ATRA",
+      "cik": 1604464,
+      "company": "Atara Biotherapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ATTO",
+      "cik": 2058707,
+      "company": "Attovia Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "share_listing",
+        "lockup_end"
+      ]
+    },
+    {
+      "ticker": "AURA",
+      "cik": 1501796,
+      "company": "Aura Biosciences",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "AVBP",
+      "cik": 1868279,
+      "company": "ArriVent BioPharma",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BAX",
+      "cik": 10456,
+      "company": "Baxter",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "BCAX",
+      "cik": 2023658,
+      "company": "Bicara Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BCDA",
+      "cik": 925741,
+      "company": "BioCardia",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BNTX",
+      "cik": 1776985,
+      "company": "BioNTech",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "CADL",
+      "cik": 1841387,
+      "company": "Candel Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "conference_talk",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CAPR",
+      "cik": 1133869,
+      "company": "Capricor Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CING",
+      "cik": 1862150,
+      "company": "Cingulate Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_stopped",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CLDX",
+      "cik": 744218,
+      "company": "Celldex",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CLRB",
+      "cik": 1279704,
+      "company": "Cellectar",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CMMB",
+      "cik": 1534248,
+      "company": "Chemomab Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "cash_until",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "CMPS",
+      "cik": 1816590,
+      "company": "Compass Pathways",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CNTB",
+      "cik": 1835268,
+      "company": "Connect Biopharma",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "CTNM",
+      "cik": 1855175,
+      "company": "Contineum and Johnson & Johnson",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DMAC",
+      "cik": 1401040,
+      "company": "DiaMedica Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DMRA",
+      "cik": 1800315,
+      "company": "Damora",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DSGN",
+      "cik": 1807120,
+      "company": "Design Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "conference_talk",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ELTX",
+      "cik": 1601485,
+      "company": "Elicio Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "EOLS",
+      "cik": 1570562,
+      "company": "Evolus",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "EQ",
+      "cik": 1746466,
+      "company": "Equillium",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ERAS",
+      "cik": 1761918,
+      "company": "Erasca",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "FENC",
+      "cik": 1211583,
+      "company": "Fennec Pharmaceuticals",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "FHTX",
+      "cik": 1822462,
+      "company": "Foghorn",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "FLNA",
+      "cik": 1069530,
+      "company": "Filana Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "GHRS",
+      "cik": 1855129,
+      "company": "GH Research",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "GRCE",
+      "cik": 1444192,
+      "company": "Grace Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "GTBP",
+      "cik": 109657,
+      "company": "GT Biopharma",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "HCWB",
+      "cik": 1828673,
+      "company": "HCW Biologics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "HRTX",
+      "cik": 818033,
+      "company": "Heron Therapeutics",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "HUMA",
+      "cik": 1818382,
+      "company": "Humacyte",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "IDYA",
+      "cik": 1676725,
+      "company": "IDEAYA Biosciences",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IMA",
+      "cik": 1835579,
+      "company": "ImageneBio",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IMCR",
+      "cik": 1671927,
+      "company": "Immunocore",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "IMMP",
+      "cik": 1506184,
+      "company": "Immutep",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice",
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "IMNM",
+      "cik": 1472012,
+      "company": "Immunome",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IMTX",
+      "cik": 1809196,
+      "company": "Immatics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "IMUX",
+      "cik": 1280776,
+      "company": "Immunic",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "INBX",
+      "cik": 2007919,
+      "company": "Inhibrx Biosciences",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "IPHA",
+      "cik": 1598599,
+      "company": "Innate Pharma",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "licensing_deal",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "IRLA",
+      "cik": 1662774,
+      "company": "IRulya Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "JBIO",
+      "cik": 1798749,
+      "company": "Jade Biosciences",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "KOD",
+      "cik": 1468748,
+      "company": "Kodiak Sciences",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "KROS",
+      "cik": 1664710,
+      "company": "Keros Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "KYNB",
+      "cik": 921299,
+      "company": "Kyntra Bio",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "LGND",
+      "cik": 886163,
+      "company": "Ligand Pharmaceuticals",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "LNTH",
+      "cik": 1521036,
+      "company": "Lantheus",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "takeover",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "LXEO",
+      "cik": 1907108,
+      "company": "Lexeo",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "LYEL",
+      "cik": 1806952,
+      "company": "Lyell Immunopharma",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MDWD",
+      "cik": 1593984,
+      "company": "MediWound",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "MGNX",
+      "cik": 1125345,
+      "company": "MacroGenics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MMM",
+      "cik": 66740,
+      "company": "3M",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "MREO",
+      "cik": 1719714,
+      "company": "Mereo BioPharma",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MRNA",
+      "cik": 1682852,
+      "company": "Moderna",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "licensing_deal",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "NERV",
+      "cik": 1598646,
+      "company": "Minerva Neurosciences",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "NGNE",
+      "cik": 1404644,
+      "company": "Neurogene",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "OBX",
+      "cik": 2130606,
+      "company": "Obsidian Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ONCY",
+      "cik": 1129928,
+      "company": "Oncolytics Biotech",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "OPTH",
+      "cik": 2027329,
+      "company": "Optimi Health",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "share_listing",
+        "lockup_end"
+      ]
+    },
+    {
+      "ticker": "ORIC",
+      "cik": 1796280,
+      "company": "ORIC",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PCVX",
+      "cik": 1649094,
+      "company": "Vaxcyte",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "PEPG",
+      "cik": 1835597,
+      "company": "PepGen",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PHAR",
+      "cik": 1828316,
+      "company": "Pharming",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "PHAT",
+      "cik": 1783183,
+      "company": "Phathom Pharmaceuticals",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "fda_decision",
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "PHIO",
+      "cik": 1533040,
+      "company": "Phio",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "PHVS",
+      "cik": 1830487,
+      "company": "Pharvaris",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "PLRX",
+      "cik": 1746473,
+      "company": "Pliant Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PMN",
+      "cik": 1374339,
+      "company": "ProMIS",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PRME",
+      "cik": 1894562,
+      "company": "Prime Medicine",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PROK",
+      "cik": 1850270,
+      "company": "ProKidney",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PVLA",
+      "cik": 1583648,
+      "company": "Palvella Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "PYXS",
+      "cik": 1782223,
+      "company": "Pyxis Oncology",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "QNRX",
+      "cik": 1671502,
+      "company": "Quoin Pharmaceuticals",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "QURE",
+      "cik": 1590560,
+      "company": "uniQure",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RANI",
+      "cik": 1856725,
+      "company": "Rani Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "REVB",
+      "cik": 1810560,
+      "company": "Revelation Biosciences",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RLMD",
+      "cik": 1553643,
+      "company": "Relmada",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RNA",
+      "cik": 2093101,
+      "company": "Atrium Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RVMD",
+      "cik": 1628171,
+      "company": "Revolution Medicines",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "SCNX",
+      "cik": 1382574,
+      "company": "Scienture",
+      "events": 2,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter",
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "SGMT",
+      "cik": 1400118,
+      "company": "Sagimet Biosciences",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SION",
+      "cik": 2036042,
+      "company": "Sionna",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SPRO",
+      "cik": 1701108,
+      "company": "Spero",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SPRY",
+      "cik": 1671858,
+      "company": "ARS Pharmaceuticals",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_refusal_letter",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "STOK",
+      "cik": 1623526,
+      "company": "Stoke Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "STRO",
+      "cik": 1382101,
+      "company": "Sutro",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "STTK",
+      "cik": 1680367,
+      "company": "Shattuck Labs",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TARA",
+      "cik": 1359931,
+      "company": "Protara Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TENX",
+      "cik": 34956,
+      "company": "Tenax Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "trial_result",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TNYA",
+      "cik": 1858848,
+      "company": "Tenaya",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_start_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TOVX",
+      "cik": 894158,
+      "company": "Theriva Biologics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "cash_until",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "TPST",
+      "cik": 1544227,
+      "company": "Tempest Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "exchange_notice",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TSHA",
+      "cik": 1806310,
+      "company": "Taysha Gene Therapies",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TVRD",
+      "cik": 1346830,
+      "company": "Tvardi Therapeutics",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "cash_until",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "TVTX",
+      "cik": 1438533,
+      "company": "Travere Therapeutics",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "fda_decision",
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "URGN",
+      "cik": 1668243,
+      "company": "UroGen Pharma",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "VOR",
+      "cik": 1817229,
+      "company": "Vor Bio",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "VTRS",
+      "cik": 1792044,
+      "company": "Viatris",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "fda_decision",
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "VXRT",
+      "cik": null,
+      "company": "Vaxart",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "WWB",
+      "cik": 2145089,
+      "company": "Windward Bio Group",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "share_listing",
+        "lockup_end"
+      ]
+    },
+    {
+      "ticker": "YARW",
+      "cik": 1566044,
+      "company": "Yarrow Bioscience",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ZNTL",
+      "cik": 1725160,
+      "company": "Zentalis",
+      "events": 2,
+      "coming": 2,
+      "kinds": [
+        "trial_result_due",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ZYME",
+      "cik": 1937653,
+      "company": "Zymeworks",
+      "events": 2,
+      "coming": 1,
+      "kinds": [
+        "licensing_deal",
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "A",
+      "cik": 1090872,
+      "company": "Agilent Technologies",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "AAPG",
+      "cik": 2023311,
+      "company": "Ascentage Pharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "AARD",
+      "cik": 1774857,
+      "company": "Aardvark Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ACTU",
+      "cik": 1652935,
+      "company": "Actuate Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "AIM",
+      "cik": 946644,
+      "company": "AIM ImmunoTech",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "AKTX",
+      "cik": 1541157,
+      "company": "Akari",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ALC",
+      "cik": 1167379,
+      "company": "Alcon",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "ALEC",
+      "cik": 1653087,
+      "company": "Alector",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "licensing_deal"
+      ]
+    },
+    {
+      "ticker": "ALHC",
+      "cik": 1832466,
+      "company": "Alignment Healthcare",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "ALLO",
+      "cik": 1737287,
+      "company": "Allogene Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ALT",
+      "cik": 1326190,
+      "company": "Altimmune",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ANVS",
+      "cik": 1477845,
+      "company": "Annovis",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ARTV",
+      "cik": 1817241,
+      "company": "Artiva Biotherapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "ATEC",
+      "cik": 1350653,
+      "company": "Alphatec (ATEC)",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "ATRC",
+      "cik": 1323885,
+      "company": "AtriCure",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "AUPH",
+      "cik": 1600620,
+      "company": "Aurinia Pharmaceuticals",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "AVZO",
+      "cik": 1739410,
+      "company": "Avenzo Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "AZR",
+      "cik": 1513525,
+      "company": "Azora",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "AZTA",
+      "cik": 933974,
+      "company": "Azenta",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "BBNX",
+      "cik": 1674632,
+      "company": "Beta Bionics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "BBOT",
+      "cik": 1869105,
+      "company": "BridgeBio Oncology Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BFLY",
+      "cik": 1804176,
+      "company": "Butterfly Network",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "BFRG",
+      "cik": 1829247,
+      "company": "BullFrog AI",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "BFRI",
+      "cik": 1858685,
+      "company": "Biofrontera",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "BIAF",
+      "cik": 1712762,
+      "company": "bioAffinity Technologies",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "BLCO",
+      "cik": 1860742,
+      "company": "Bausch + Lomb",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "BLLN",
+      "cik": 2070849,
+      "company": "BillionToOne",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "BLRX",
+      "cik": 1498403,
+      "company": "BioLineRx",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "BLTE",
+      "cik": 1889109,
+      "company": "Belite Bio",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "BNTC",
+      "cik": 1808898,
+      "company": "Benitec",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "BOLT",
+      "cik": 1641281,
+      "company": "Bolt Biotherapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "BYSI",
+      "cik": 1677940,
+      "company": "BeyondSpring",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "CAMP",
+      "cik": 1736730,
+      "company": "CAMP4 Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CDNA",
+      "cik": 1217234,
+      "company": "CareDx",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "CELU",
+      "cik": 1752828,
+      "company": "Celularity",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "CELZ",
+      "cik": 1187953,
+      "company": "Creative Medical Technology",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "CGON",
+      "cik": 1991792,
+      "company": "CG Oncology",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CLLS",
+      "cik": 1627281,
+      "company": "Cellectis",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CLOV",
+      "cik": 1801170,
+      "company": "Clover Health",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "CNSP",
+      "cik": 1729427,
+      "company": "CNS Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CNSY",
+      "cik": 1095981,
+      "company": "Cerenome",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "CRBP",
+      "cik": 1595097,
+      "company": "Corbus Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CRBU",
+      "cik": 1619856,
+      "company": "Caribou Biosciences",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "CRIS",
+      "cik": null,
+      "company": "Curis",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CTKB",
+      "cik": 1831915,
+      "company": "Cytek Biosciences",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "CTMX",
+      "cik": 1501989,
+      "company": "CytomX Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CTOR",
+      "cik": 1851484,
+      "company": "Citius Oncology",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "CURX",
+      "cik": 2025942,
+      "company": "Curanex Pharmaceuticals",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "DCOY",
+      "cik": 1615219,
+      "company": "Decoy",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "DCTH",
+      "cik": 872912,
+      "company": "Delcath Systems",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "DHR",
+      "cik": 313616,
+      "company": "Danaher",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "DRTS",
+      "cik": 1871321,
+      "company": "Alpha Tau Medical",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "DWTX",
+      "cik": 1818844,
+      "company": "Dogwood Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "DYAI",
+      "cik": 1213809,
+      "company": "Dyadic International",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "EDSA",
+      "cik": 1540159,
+      "company": "Edesa Biotech",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ELDN",
+      "cik": 1404281,
+      "company": "Eledon Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ELUT",
+      "cik": 1708527,
+      "company": "Elutia",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "EMBC",
+      "cik": 1872789,
+      "company": "Embecta",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "ENLV",
+      "cik": 1596812,
+      "company": "Enlivex",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "ENSC",
+      "cik": 1716947,
+      "company": "Ensysce Biosciences",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "EPRX",
+      "cik": 1581178,
+      "company": "Eupraxia Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "ERNA",
+      "cik": 748592,
+      "company": "Ernexa",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "ESLA",
+      "cik": 1844417,
+      "company": "Estrella Immunopharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "EVAX",
+      "cik": 1828253,
+      "company": "Evaxion",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "EW",
+      "cik": 1099800,
+      "company": "Edwards Lifesciences",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "EWTX",
+      "cik": 1710072,
+      "company": "Servier (earlier Edgewise)",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "FATE",
+      "cik": 1434316,
+      "company": "Fate Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "FBIO",
+      "cik": 1429260,
+      "company": "Fortress Biotech",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "FBLG",
+      "cik": 1958777,
+      "company": "FibroBiologics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "FRNM",
+      "cik": 2017526,
+      "company": "Freenome",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "GALT",
+      "cik": 1133416,
+      "company": "Galectin Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "GANX",
+      "cik": 1819411,
+      "company": "Gain Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "GDRX",
+      "cik": 1809519,
+      "company": "GoodRx",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "GDTC",
+      "cik": 1873093,
+      "company": "CytoMed Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "GEHC",
+      "cik": 1932393,
+      "company": "GE HealthCare",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "GERN",
+      "cik": 886744,
+      "company": "Geron",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "GKOS",
+      "cik": 1192448,
+      "company": "Glaukos",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "GLMD",
+      "cik": null,
+      "company": "Galmed Pharmaceuticals",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "GMRS",
+      "cik": 1898718,
+      "company": "GMR Solutions",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "GNFT",
+      "cik": null,
+      "company": "Genfit",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "GNLX",
+      "cik": 1231457,
+      "company": "Genelux",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "GNPX",
+      "cik": 1595248,
+      "company": "Genprex",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "GUTS",
+      "cik": 1572616,
+      "company": "Fractyl Health",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "HAE",
+      "cik": 313143,
+      "company": "Haemonetics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "HALO",
+      "cik": 1159036,
+      "company": "Halozyme Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "HCM",
+      "cik": 1648257,
+      "company": "HUTCHMED and AstraZeneca",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "HELP",
+      "cik": 1833141,
+      "company": "Helus Pharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "HROW",
+      "cik": 1360214,
+      "company": "Harrow",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "HSIC",
+      "cik": 1000228,
+      "company": "Henry Schein",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "IBIO",
+      "cik": 1420720,
+      "company": "iBio",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "ICUI",
+      "cik": 883984,
+      "company": "ICU Medical",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "IFRX",
+      "cik": 1708688,
+      "company": "InflaRx",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "IKT",
+      "cik": 1750149,
+      "company": "Inhibikase Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "ILMN",
+      "cik": 1110803,
+      "company": "Illumina",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "IMNN",
+      "cik": 749647,
+      "company": "Imunon",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "INAB",
+      "cik": 1740279,
+      "company": "IN8bio",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "INDV",
+      "cik": null,
+      "company": "Indivior",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "INKT",
+      "cik": 1840229,
+      "company": "MiNK Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "INMB",
+      "cik": 1711754,
+      "company": "INmune Bio",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "INO",
+      "cik": 1055726,
+      "company": "Inovio Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IPSC",
+      "cik": 1850119,
+      "company": "Century Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "IR",
+      "cik": 1699150,
+      "company": "Ingersoll Rand",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "IVVD",
+      "cik": 1832038,
+      "company": "Invivyd",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "JSPR",
+      "cik": 1788028,
+      "company": "Jasper Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "JUNS",
+      "cik": 1679628,
+      "company": "Jupiter Neurosciences",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "KNSA",
+      "cik": 1730430,
+      "company": "Kiniksa",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "KPRX",
+      "cik": 1372514,
+      "company": "Kiora Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "KPTI",
+      "cik": null,
+      "company": "Karyopharm Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "KPTIQ",
+      "cik": null,
+      "company": "Karyopharm Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "KRRO",
+      "cik": 1703647,
+      "company": "Korro",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "KTTA",
+      "cik": 1841330,
+      "company": "Pasithea Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "KZIA",
+      "cik": 1075880,
+      "company": "Kazia",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "LCTX",
+      "cik": 876343,
+      "company": "Lineage Cell Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "LEGN",
+      "cik": 1801198,
+      "company": "Legend Biotech",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "LENZ",
+      "cik": 1815776,
+      "company": "LENZ Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "LEXX",
+      "cik": 1348362,
+      "company": "Lexaria Bioscience",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "LH",
+      "cik": 920148,
+      "company": "Labcorp",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "LIMN",
+      "cik": 1971387,
+      "company": "Liminatus Pharma",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "LONA",
+      "cik": 1620463,
+      "company": "LeonaBio",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "LPCN",
+      "cik": 1535955,
+      "company": "Lipocine",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "LRMR",
+      "cik": 1374690,
+      "company": "Larimar Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MAIA",
+      "cik": 1878313,
+      "company": "MAIA Biotechnology",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "MBIO",
+      "cik": 1680048,
+      "company": "Mustang Bio",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "MCK",
+      "cik": 927653,
+      "company": "McKesson",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "MCRB",
+      "cik": 1609809,
+      "company": "Seres Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MDCX",
+      "cik": 1997296,
+      "company": "Medicus Pharma",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "MDLN",
+      "cik": 2046386,
+      "company": "Medline",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "MESO",
+      "cik": 1345099,
+      "company": "Mesoblast",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "MIRA",
+      "cik": 1904286,
+      "company": "MIRA Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "MMED",
+      "cik": 2062583,
+      "company": "MiniMed",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "MNPR",
+      "cik": 1645469,
+      "company": "Monopar Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "MTD",
+      "cik": 1037646,
+      "company": "Mettler-Toledo International",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "NEOG",
+      "cik": 711377,
+      "company": "Neogen",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "NGEN",
+      "cik": 1751912,
+      "company": "NervGen",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "NKTX",
+      "cik": 1787400,
+      "company": "Nkarta",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "NRSN",
+      "cik": 1875091,
+      "company": "NeuroSense Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "NRXP",
+      "cik": 1719406,
+      "company": "NRx",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "NVAX",
+      "cik": 1000694,
+      "company": "Sanofi with Novavax",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "NVCR",
+      "cik": 1645113,
+      "company": "Novocure",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "NVCT",
+      "cik": 1875558,
+      "company": "Nuvectis Pharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "OKYO",
+      "cik": 1849296,
+      "company": "OKYO Pharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "OLMA",
+      "cik": 1750284,
+      "company": "Olema Oncology",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "OMDA",
+      "cik": 1611115,
+      "company": "Omada Health",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "ORGO",
+      "cik": 1661181,
+      "company": "Organogenesis",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "PBYI",
+      "cik": 1401667,
+      "company": "Puma Biotechnology",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "PCSA",
+      "cik": 1533743,
+      "company": "Processa Pharmaceuticals",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "PDSB",
+      "cik": 1472091,
+      "company": "PDS Biotechnology",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "PG",
+      "cik": 80424,
+      "company": "Procter & Gamble",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "PGEN",
+      "cik": 1356090,
+      "company": "Precigen",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "PLX",
+      "cik": 1006281,
+      "company": "Protalix BioTherapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "PMCB",
+      "cik": 1157075,
+      "company": "PharmaCyte Biotech",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "PMVP",
+      "cik": 1699382,
+      "company": "PMV Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "PODD",
+      "cik": 1145197,
+      "company": "Insulet",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "PPCB",
+      "cik": 1517681,
+      "company": "Propanc",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "PRFX",
+      "cik": 1801834,
+      "company": "PRF Technologies",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "PRTA",
+      "cik": 1559053,
+      "company": "Prothena",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "QNCX",
+      "cik": null,
+      "company": "Quince Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "QUIT",
+      "cik": 949858,
+      "company": "Achieve Life Sciences",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "RADX",
+      "cik": 1949257,
+      "company": "Radiopharm Theranostics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "RCEL",
+      "cik": 1762303,
+      "company": "AVITA Medical",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "RCUS",
+      "cik": 1724521,
+      "company": "Arcus Biosciences",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RDHL",
+      "cik": 1553846,
+      "company": "RedHill Biopharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "REPL",
+      "cik": 1737953,
+      "company": "Replimune",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "RFL",
+      "cik": 1713863,
+      "company": "Rafael Holdings",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "RIGL",
+      "cik": 1034842,
+      "company": "Rigel Pharmaceuticals",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "RMD",
+      "cik": 943819,
+      "company": "Resmed",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "RMTI",
+      "cik": 1041024,
+      "company": "Rockwell Medical",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "ROIV",
+      "cik": 1635088,
+      "company": "Roivant Sciences",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "RPRX",
+      "cik": 1802768,
+      "company": "Royalty Pharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "RVTY",
+      "cik": 31791,
+      "company": "Revvity",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "SCNI",
+      "cik": 1611747,
+      "company": "Scinai Immunotherapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "SENS",
+      "cik": 1616543,
+      "company": "Senseonics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "SIGA",
+      "cik": 1010086,
+      "company": "SIGA Technologies",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "SKYE",
+      "cik": 1516551,
+      "company": "Skye Bioscience",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "SLBT",
+      "cik": 2070534,
+      "company": "SL Science",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "SLGL",
+      "cik": 1684693,
+      "company": "Sol-Gel Technologies",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SLN",
+      "cik": 1479615,
+      "company": "Silence Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "takeover"
+      ]
+    },
+    {
+      "ticker": "SLS",
+      "cik": 1390478,
+      "company": "SELLAS Life Sciences",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "SLXN",
+      "cik": 2022416,
+      "company": "Silexion Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "SNGX",
+      "cik": 812796,
+      "company": "Soligenix",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SPRB",
+      "cik": 1683553,
+      "company": "Spruce Biosciences",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SRZN",
+      "cik": 1824893,
+      "company": "Surrozen",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "SUPN",
+      "cik": 1625297,
+      "company": "Supernus Pharmaceuticals",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "SVRA",
+      "cik": 1160308,
+      "company": "Savara",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "TBPH",
+      "cik": null,
+      "company": "Theravance Biopharma",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "TCRT",
+      "cik": 1107421,
+      "company": "Alaunos Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_stopped"
+      ]
+    },
+    {
+      "ticker": "TELO",
+      "cik": 1971532,
+      "company": "Telomir Pharmaceuticals",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "TIL",
+      "cik": 1789769,
+      "company": "Instil Bio",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TRAW",
+      "cik": 1130598,
+      "company": "Traws Pharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "TRDA",
+      "cik": 1689375,
+      "company": "Entrada Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "TRLN",
+      "cik": 1162194,
+      "company": "Treeline Biosciences",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "trial_result"
+      ]
+    },
+    {
+      "ticker": "TWST",
+      "cik": 1581280,
+      "company": "Twist Bioscience",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "TXMD",
+      "cik": 25743,
+      "company": "TherapeuticsMD",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_refusal_letter"
+      ]
+    },
+    {
+      "ticker": "VANI",
+      "cik": 1266806,
+      "company": "Vivani",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_start_due"
+      ]
+    },
+    {
+      "ticker": "VCRE",
+      "cik": 2124403,
+      "company": "Vicore Pharma",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "VERU",
+      "cik": 863894,
+      "company": "Veru",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "VIVS",
+      "cik": 1497253,
+      "company": "VivoSim Labs",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "VRDN",
+      "cik": 1590750,
+      "company": "Viridian Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "VTVT",
+      "cik": 1641489,
+      "company": "vTv Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "trial_result_due"
+      ]
+    },
+    {
+      "ticker": "VYGR",
+      "cik": 1640266,
+      "company": "Voyager Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "WHWK",
+      "cik": 1422142,
+      "company": "Whitehawk Therapeutics",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "cash_until"
+      ]
+    },
+    {
+      "ticker": "WST",
+      "cik": 105770,
+      "company": "West Pharmaceutical Services",
+      "events": 1,
+      "coming": 1,
+      "kinds": [
+        "conference_talk"
+      ]
+    },
+    {
+      "ticker": "XFOR",
+      "cik": 1501697,
+      "company": "X4 Pharmaceuticals",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "XTLB",
+      "cik": 1023549,
+      "company": "XTL Biopharmaceuticals",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    },
+    {
+      "ticker": "ZVRA",
+      "cik": 1434647,
+      "company": "Zevra Therapeutics",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "fda_decision"
+      ]
+    },
+    {
+      "ticker": "ZYBT",
+      "cik": 1975641,
+      "company": "Zhengye Biotechnology",
+      "events": 1,
+      "coming": 0,
+      "kinds": [
+        "exchange_notice"
+      ]
+    }
+  ]
+}
