@@ -71,3 +71,5 @@ curl -s "https://newscience.ac/api/v1/events?view=coverage"
 ## Licence and terms
 
 The free 12-company sample and coverage file are free to inspect and test. Institutional Feed ($299/month or $2,990/year, available directly at [newscience.ac/pricing](https://newscience.ac/pricing) or on [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)) covers up to 10 people of one organization, including use in internal research and quantitative models. This is not investment or medical advice.
+
+- **Zenodo Open Dataset (CC BY 4.0, 1,458 FDA Approvals + 6 Modalities):** https://zenodo.org/record/25724750 (`10.5281/zenodo.25724750`)
