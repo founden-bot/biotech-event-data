@@ -2,6 +2,7 @@
 
 **Dated biotech and FDA clinical/regulatory events in one flat table, keyed by US stock ticker and SEC number (CIK).**
 
+- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
 - [JPM 2027 coverage for analysts and deal teams](https://github.com/founden-bot/jpm-healthcare-conference-2027/blob/main/coverage-2026-12-28.md). Choose by fund or field, then [check upcoming company dates](https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=dataset&utm_campaign=jpm2027_coverage&utm_content=event_data).
 - **Full product page and live preview:** [newscience.ac/biotech-event-data](https://newscience.ac/biotech-event-data)
 - **Compliance and due-diligence answers (20 questions for fund compliance teams):** [newscience.ac/biotech-event-data/due-diligence](https://newscience.ac/biotech-event-data/due-diligence)
