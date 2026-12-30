@@ -2,7 +2,7 @@
 
 FDA decisions, clinical trial results, stopped trials, takeovers, licensing deals and cash runway of 655 US-listed companies in one table: one row per event, keyed by ticker and SEC number (CIK), with a link to the source of each row.
 
-**633 past FDA dates and trial results also hold what the company's share did**: the closing price before the news and after it, and what biotech shares as a whole did in the same days. Companies that were bought or went bankrupt since are in it.
+The full file has 4,602 events. **633 events have stock prices, covering 620 distinct stock returns.** Each priced row gives the dates used for the stock and the comparison fund. These dates can differ. The history includes companies that were later acquired or delisted.
 
 The free sample includes 218 events involving 12 companies (AXSM, BEAM, BIIB, FDMT, GILD, INSM, KYMR, RARE, REGN, RXRX, SRPT, VRTX). A company may be the other party in a deal or drug partnership. The price always belongs to `share_ticker`. [See all companies and download options](https://newscience.ac/biotech-event-data).
 
@@ -24,16 +24,16 @@ In Google Sheets:
 
 The 8 largest moves in the free sample:
 
-| Ticker | Drug | What happened | Days compared | Share | All biotech |
+| Ticker | Drug | What happened | Stock dates | Share | Biotech fund |
 |---|---|---|---|---|---|
-| AXSM | Auvelity (dextromethorphan and bupropion) | Approved on August 18, 2022, 361 days late | Aug 17, 2022 to Aug 22, 2022 | +49.5% | -4.1% |
-| BIIB | Aduhelm (aducanumab) | Approved on June 7, 2021, on the day | Jun 3, 2021 to Jun 9, 2021 | +49.3% | +5.3% |
-| SAGE | Zurzuvae (zuranolone) | Approved on August 4, 2023, 1 day early | Aug 1, 2023 to Aug 8, 2023 | -47.4% | -4.8% |
-| RARE | apazunersen (GTX-102) | Main goal missed. Phase 3 Aspire, apazunersen (GTX-102) | Aug 27, 2026 to Sep 10, 2026 | -45.2% | -6.9% |
-| SRPT | Elevidys (delandistrogene moxeparvovec) | Approved on June 20, 2024, 1 day early | Jun 14, 2024 to Jun 21, 2024 | +30.8% | +0.7% |
-| RXRX | REC-994 | Trial update. SYCAMORE (Phase 2): development stopped | May 2, 2025 to May 6, 2025 | -27% | -7.6% |
-| RARE | Fayuvi (rebisufligene etisparvovec) | Refused on July 7, 2025, 42 days early | Jul 3, 2025 to Jul 11, 2025 | -26.1% | +2.1% |
-| AXSM | AXS-07 | Refused on April 30, 2022, on the day | Apr 29, 2022 to May 4, 2022 | +21.3% | 0% |
+| AXSM | Auvelity (dextromethorphan and bupropion) | Approved on August 18, 2022, 361 days late | Aug 17, 2022 to Aug 22, 2022 | +49.5% | XBI -4.1% |
+| BIIB | Aduhelm (aducanumab) | Approved on June 7, 2021, on the day | Jun 3, 2021 to Jun 9, 2021 | +49.3% | XBI +5.3% |
+| SAGE | Zurzuvae (zuranolone) | Approved on August 4, 2023, 1 day early | Aug 1, 2023 to Aug 8, 2023 | -47.4% | XBI -4.8% |
+| RARE | apazunersen (GTX-102) | Main goal missed. Phase 3 Aspire, apazunersen (GTX-102) | Aug 27, 2026 to Sep 10, 2026 | -45.2% | XBI -6.9% |
+| SRPT | Elevidys (delandistrogene moxeparvovec) | Approved on June 20, 2024, 1 day early | Jun 14, 2024 to Jun 21, 2024 | +30.8% | XBI +0.7% |
+| RXRX | REC-994 | Trial update. SYCAMORE (Phase 2): development stopped | May 2, 2025 to May 6, 2025 | -27% | XBI -7.6% |
+| RARE | Fayuvi (rebisufligene etisparvovec) | Refused on July 7, 2025, 42 days early | Jul 3, 2025 to Jul 11, 2025 | -26.1% | XBI +2.1% |
+| AXSM | AXS-07 | Refused on April 30, 2022, on the day | Apr 29, 2022 to May 4, 2022 | +21.3% | XBI 0% |
 
 The 59 priced rows in the free sample cover 57 distinct stock returns. If multiple events share the same ticker and price dates, the example counts the return once under overlap. News on the same days can affect the move.
 
@@ -58,7 +58,8 @@ For smaller companies, decision by decision since 2019: [what an FDA decision do
 - `known_on`: the day the source made it public. Filter on it to see only what was known on a past day. Empty where the source gives no such day, as for FDA refusal letters.
 - `outcome`: what that row's own day settled. What came later stands in `detail`.
 - `share_from` and `share_to`: dates of the actual closing prices used. The return is 100 times the price change divided by the earlier price. Treat returns and later share sales as outcomes when testing a rule against history.
-- All 32 columns are explained on [the data page](https://newscience.ac/biotech-event-data#columns).
+- `biotech_fund`, `biotech_from` and `biotech_to` identify the comparison fund and its actual closing dates. When a fund price is missing, the calculation uses nearby trading days. Filter for matching dates if your analysis requires the same period.
+- All 35 columns are explained on [the data page](https://newscience.ac/biotech-event-data#columns).
 
 The collection began on December 25, 2026. Older rows were read back from their sources. New drug approvals go back to 1985, FDA refusal letters to 2009, the days the FDA was due to decide to 2019, most other events to 2026. Share prices come from the SEC's public files of undelivered shares, which miss some days: a row without a price there is left empty.
 
