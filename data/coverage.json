@@ -51,7 +51,7 @@
    "ticker": "NVS",
    "cik": 1114448,
    "company": "Novartis",
-   "events": 65,
+   "events": 66,
    "coming": 1,
    "kinds": [
     "fda_decision",
@@ -108,7 +108,7 @@
    "ticker": "REGN",
    "cik": 872589,
    "company": "Regeneron",
-   "events": 53,
+   "events": 52,
    "coming": 3,
    "kinds": [
     "fda_decision",
@@ -438,19 +438,6 @@
    ]
   },
   {
-   "ticker": "GMAB",
-   "cik": 1434265,
-   "company": "Genmab",
-   "events": 11,
-   "coming": 1,
-   "kinds": [
-    "fda_due_date",
-    "fda_decision",
-    "trial_stopped",
-    "conference_talk"
-   ]
-  },
-  {
    "ticker": "RYTM",
    "cik": 1649904,
    "company": "Rhythm Pharmaceuticals",
@@ -542,6 +529,19 @@
     "lockup_end",
     "trial_result_due",
     "cash_until"
+   ]
+  },
+  {
+   "ticker": "GMAB",
+   "cik": 1434265,
+   "company": "Genmab",
+   "events": 10,
+   "coming": 1,
+   "kinds": [
+    "fda_due_date",
+    "fda_decision",
+    "trial_stopped",
+    "conference_talk"
    ]
   },
   {
