@@ -1,0 +1,265 @@
+"""Zero-dependency HTTP & Streamable HTTP MCP client for NewScience (newscience.ac)."""
+
+from __future__ import annotations
+
+import json
+import os
+import urllib.error
+import urllib.parse
+import urllib.request
+from typing import Any, Dict, List, Optional
+
+DEFAULT_BASE_URL = "https://newscience.ac"
+USER_AGENT = "newscience-python/0.1.0 (+https://newscience.ac)"
+
+
+class NewScienceError(RuntimeError):
+    """Raised when the NewScience API returns an error or invalid response."""
+
+    def __init__(self, message: str, status: Optional[int] = None, body: str = "") -> None:
+        super().__init__(message)
+        self.status = status
+        self.body = body
+
+
+class NewScience:
+    """Client for NewScience public and authenticated biotech event endpoints.
+
+    Public clinical, FDA PDUFA, expected readout, catalyst, and JPM 2027 endpoints work
+    with no API key. Pass ``api_key`` (or set ``NEWSCIENCE_API_KEY``) to unlock full
+    Researcher Pro or Institutional rows (all 3,645 specialist 13F fund holdings, all
+    4,602 ticker-keyed events, cash runway, and stock screener exports).
+    """
+
+    def __init__(
+        self,
+        api_key: Optional[str] = None,
+        base_url: str = DEFAULT_BASE_URL,
+        timeout: float = 20.0,
+    ) -> None:
+        self.api_key = api_key if api_key is not None else os.environ.get("NEWSCIENCE_API_KEY")
+        self.base_url = base_url.rstrip("/")
+        self.timeout = timeout
+
+    def _headers(self, extra: Optional[Dict[str, str]] = None) -> Dict[str, str]:
+        headers = {
+            "Accept": "application/json",
+            "User-Agent": USER_AGENT,
+        }
+        if self.api_key:
+            headers["Authorization"] = f"Bearer {self.api_key}"
+        if extra:
+            headers.update(extra)
+        return headers
+
+    def get(self, path: str, params: Optional[Dict[str, Any]] = None) -> Any:
+        """Issue a GET request to a NewScience JSON API path."""
+        url = f"{self.base_url}/{path.lstrip('/')}"
+        if params:
+            clean = {k: v for k, v in params.items() if v is not None}
+            if clean:
+                url = f"{url}?{urllib.parse.urlencode(clean)}"
+        req = urllib.request.Request(url, headers=self._headers(), method="GET")
+        try:
+            with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+                raw = resp.read().decode("utf-8")
+                return json.loads(raw)
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "ignore")
+            raise NewScienceError(f"HTTP {exc.code} for {url}: {body[:240]}", status=exc.code, body=body) from exc
+        except urllib.error.URLError as exc:
+            raise NewScienceError(f"Connection error for {url}: {exc}") from exc
+
+    # --- High-level biotech & JPM 2027 endpoints ---
+
+    def coverage(self) -> Dict[str, Any]:
+        """Return live ticker, event, and historical share-move coverage metrics."""
+        return self.get("/api/v1/events", {"view": "coverage"})
+
+    def jpm_schedule(self, conference_id: str = "jpm-healthcare-2027") -> Dict[str, Any]:
+        """Return confirmed presentations and schedule metadata for JPM 2027."""
+        return self.get(f"/api/v1/conferences/{urllib.parse.quote(conference_id)}")
+
+    def jpm_week_events(self) -> Dict[str, Any]:
+        """Return receptions, Biotech Showcase overlaps, and side events around JPM 2027."""
+        return self.get("/api/v1/jpm-week-events")
+
+    def fda_decisions(self) -> Dict[str, Any]:
+        """Return pending FDA PDUFA decision dates with verbatim company quotes and sources."""
+        return self.get("/api/v1/fda-decisions", {"format": "json"})
+
+    def expected_readouts(self) -> Dict[str, Any]:
+        """Return company-stated 2027 Phase 2/3 clinical trial readout windows."""
+        return self.get("/api/v1/expected-readouts", {"format": "json"})
+
+    def catalysts(self) -> Dict[str, Any]:
+        """Return unified 2027 biotech catalyst calendar across FDA dates, readouts, and JPM talks."""
+        return self.get("/api/v1/catalysts", {"format": "json"})
+
+    def events(
+        self,
+        ticker: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> Dict[str, Any]:
+        """Return dated biotech clinical and regulatory events (filterable by US ticker)."""
+        return self.get("/api/v1/events", {"ticker": ticker, "limit": limit})
+
+    def fund_holdings(self) -> Dict[str, Any]:
+        """Return SEC Form 13F biotech equity holdings across 82 specialist healthcare funds."""
+        return self.get("/api/v1/fund-holdings", {"format": "json"})
+
+    def cash_runway(self) -> Dict[str, Any]:
+        """Return company-stated cash runway disclosures across listed biotechs."""
+        return self.get("/api/v1/cash-runway", {"format": "json"})
+
+    def partner_seekers(self) -> Dict[str, Any]:
+        """Return biotech companies publicly seeking licensing partners or strategic alternatives."""
+        return self.get("/api/v1/partner-seekers", {"format": "json"})
+
+    def stock_screener(self) -> Dict[str, Any]:
+        """Return biotech stock screener rows (next catalyst, cash runway, notices, fund count)."""
+        return self.get("/api/v1/stock-screener", {"format": "json"})
+
+    def acquisitions(self) -> Dict[str, Any]:
+        """Return biotech acquisitions and disclosed deal terms."""
+        return self.get("/api/v1/acquisitions", {"format": "json"})
+
+    def licensing_deals(self) -> Dict[str, Any]:
+        """Return disclosed pharma licensing and collaboration deals."""
+        return self.get("/api/v1/licensing-deals", {"format": "json"})
+
+    def patent_expirations(self) -> Dict[str, Any]:
+        """Return key drug patent expiration and loss-of-exclusivity records."""
+        return self.get("/api/v1/patent-expirations", {"format": "json"})
+
+    def ir_firms(self) -> Dict[str, Any]:
+        """Return biotech investor-relations firms mapped to client companies from press releases."""
+        return self.get("/api/v1/ir-firms", {"format": "json"})
+
+    def database_prices(self) -> Dict[str, Any]:
+        """Return public-contract pricing for commercial pharma intelligence databases."""
+        return self.get("/api/v1/database-prices", {"format": "json"})
+
+    def trial_delays(self) -> Dict[str, Any]:
+        """Return ClinicalTrials.gov primary completion date shift records."""
+        return self.get("/api/v1/trial-delays", {"format": "json"})
+
+    # --- Streamable HTTP MCP helper ---
+
+    def _mcp_request(self, method: str, params: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        url = f"{self.base_url}/api/mcp"
+        payload = json.dumps({
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": method,
+            "params": params or {},
+        }).encode("utf-8")
+        headers = self._headers({
+            "Content-Type": "application/json",
+            "Accept": "application/json, text/event-stream",
+        })
+        req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+                raw = resp.read().decode("utf-8", "ignore")
+                if "data:" in raw:
+                    for line in raw.splitlines():
+                        if line.startswith("data:"):
+                            raw = line[5:].strip()
+                            break
+                data = json.loads(raw)
+                if "error" in data:
+                    raise NewScienceError(f"MCP error: {data['error']}")
+                return data.get("result", data)
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "ignore")
+            raise NewScienceError(f"MCP HTTP {exc.code}: {body[:240]}", status=exc.code, body=body) from exc
+
+    def mcp_tools(self) -> List[Dict[str, Any]]:
+        """List live tools exposed by the NewScience Streamable HTTP MCP server."""
+        result = self._mcp_request("tools/list", {})
+        return result.get("tools", [])
+
+    def mcp_call(self, name: str, arguments: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        """Invoke a tool on the NewScience Streamable HTTP MCP server."""
+        return self._mcp_request("tools/call", {"name": name, "arguments": arguments or {}})
+
+
+def _default() -> NewScience:
+    return NewScience()
+
+
+def coverage() -> Dict[str, Any]:
+    return _default().coverage()
+
+
+def jpm_schedule(conference_id: str = "jpm-healthcare-2027") -> Dict[str, Any]:
+    return _default().jpm_schedule(conference_id=conference_id)
+
+
+def jpm_week_events() -> Dict[str, Any]:
+    return _default().jpm_week_events()
+
+
+def fda_decisions() -> Dict[str, Any]:
+    return _default().fda_decisions()
+
+
+def expected_readouts() -> Dict[str, Any]:
+    return _default().expected_readouts()
+
+
+def catalysts() -> Dict[str, Any]:
+    return _default().catalysts()
+
+
+def events(ticker: Optional[str] = None, limit: Optional[int] = None) -> Dict[str, Any]:
+    return _default().events(ticker=ticker, limit=limit)
+
+
+def fund_holdings() -> Dict[str, Any]:
+    return _default().fund_holdings()
+
+
+def cash_runway() -> Dict[str, Any]:
+    return _default().cash_runway()
+
+
+def partner_seekers() -> Dict[str, Any]:
+    return _default().partner_seekers()
+
+
+def stock_screener() -> Dict[str, Any]:
+    return _default().stock_screener()
+
+
+def acquisitions() -> Dict[str, Any]:
+    return _default().acquisitions()
+
+
+def licensing_deals() -> Dict[str, Any]:
+    return _default().licensing_deals()
+
+
+def patent_expirations() -> Dict[str, Any]:
+    return _default().patent_expirations()
+
+
+def ir_firms() -> Dict[str, Any]:
+    return _default().ir_firms()
+
+
+def database_prices() -> Dict[str, Any]:
+    return _default().database_prices()
+
+
+def trial_delays() -> Dict[str, Any]:
+    return _default().trial_delays()
+
+
+def mcp_tools() -> List[Dict[str, Any]]:
+    return _default().mcp_tools()
+
+
+def mcp_call(name: str, arguments: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+    return _default().mcp_call(name=name, arguments=arguments)
