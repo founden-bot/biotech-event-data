@@ -8,6 +8,7 @@ import csv
 import io
 import os
 import sys
+import urllib.parse
 import urllib.request
 
 API = "https://newscience.ac/api/v1/events"
@@ -15,11 +16,17 @@ API = "https://newscience.ac/api/v1/events"
 
 def fetch_events(ticker=None):
     key = os.environ.get("NEWSCIENCE_API_KEY", "").strip()
-    url = f"{API}?format=csv" + ("" if key else "&sample=1") + (f"&ticker={ticker.upper()}" if ticker else "")
+    ticker = ticker.strip().upper() if ticker else None
+    params = {"format": "csv"}
+    if not key:
+        params["sample"] = "1"
+    if ticker:
+        params["ticker"] = ticker
+    url = API + "?" + urllib.parse.urlencode(params)
     head = {"User-Agent": "biotech-event-data-example/1.1", **({"Authorization": f"Bearer {key}"} if key else {})}
     with urllib.request.urlopen(urllib.request.Request(url, headers=head), timeout=30) as answer:
         rows = list(csv.DictReader(io.StringIO(answer.read().decode())))
-    return [r for r in rows if not ticker or r["ticker"] == ticker.upper()]
+    return [r for r in rows if not ticker or ticker in (r["ticker"], r["counterparty_ticker"])]
 
 
 if __name__ == "__main__":
