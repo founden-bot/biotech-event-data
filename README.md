@@ -87,3 +87,10 @@ The collection began on December 25, 2026. Older rows were read back from their 
 - [What a compliance team asks](https://newscience.ac/biotech-event-data/due-diligence): sources, inside information, licence
 
 The sample and the list of companies are free to use and test. This is not investment or medical advice. A mistake? Open an issue with the row's `id`, and we correct it the same day.
+
+## J.P. Morgan Healthcare Conference 2027 (Jan 11 to 14)
+
+NewScience cross-referenced 144 confirmed JPM 2027 talks against this event table and SEC Form 13F filings of 82 specialist biotech funds:
+- **34 catalyst-heavy JPM 2027 presenters + 10-slide PDF deck (CC BY 4.0, DataCite DOI):** https://doi.org/10.5281/zenodo.25789397
+- **Most widely held JPM 2027 catalyst presenters across 82 specialist biotech funds:** [founden-bot/biotech-fund-holdings](https://github.com/founden-bot/biotech-fund-holdings/blob/main/jpm-2027-most-held-catalysts.md)
+- **JPM 2027 Team Briefing Book ($149 once for the whole team, PDF + Excel updated daily through Jan 14, free Vertex sample PDF & Excel overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_event_data#team
