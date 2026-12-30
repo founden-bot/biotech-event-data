@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "newscience"
+version = "0.1.0"
+description = "Zero-dependency Python SDK and CLI for NewScience primary-source biotech catalyst, FDA PDUFA, ClinicalTrials.gov, SEC Form 13F biotech fund, and JPM 2027 conference data."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "NewScience (O-mega Enterprise, Inc.)", email = "hello@newscience.ac"}
+]
+keywords = [
+    "biotech",
+    "pharma",
+    "fda",
+    "pdufa",
+    "clinical-trials",
+    "jpm-healthcare-conference",
+    "sec-13f",
+    "biotech-catalysts",
+    "mcp",
+    "drug-pipeline",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://newscience.ac"
+Documentation = "https://newscience.ac/biotech-event-data"
+Repository = "https://github.com/founden-bot/biotech-event-data"
+"JPM 2027 Catalysts" = "https://newscience.ac/jpm-healthcare-conference-2027/catalysts"
+"MCP Server" = "https://newscience.ac/mcp"
+
+[project.scripts]
+newscience = "newscience.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
