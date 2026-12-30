@@ -1,34 +1,29 @@
 #!/usr/bin/env python3
-"""Fetch dated biotech events from NewScience (free 12-company sample, or full 559-ticker feed with an API key)."""
+"""What is coming: FDA decisions, trial results and talks. Free for 12 companies, all of them with a key.
 
+    python3 fetch_upcoming_catalysts.py            the 12 companies of the free sample
+    NEWSCIENCE_API_KEY=... python3 fetch_upcoming_catalysts.py AZN
+"""
 import csv
 import io
 import os
 import sys
 import urllib.request
 
-BASE = "https://newscience.ac/api/v1/events"
+API = "https://newscience.ac/api/v1/events"
 
 
-def fetch_events(ticker: str | None = None, state: str = "coming") -> list[dict[str, str]]:
-    api_key = os.environ.get("NEWSCIENCE_API_KEY", "").strip()
-    url = f"{BASE}?format=csv" if api_key else f"{BASE}?sample=1&format=csv"
-    if ticker:
-        url += f"&ticker={ticker.upper()}"
-    req = urllib.request.Request(url, headers={"User-Agent": "biotech-event-data-example/1.0"})
-    if api_key:
-        req.add_header("Authorization", f"Bearer {api_key}")
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        text = resp.read().decode("utf-8")
-    rows = list(csv.DictReader(io.StringIO(text)))
-    if state:
-        rows = [r for r in rows if r.get("state") == state]
-    return sorted(rows, key=lambda r: r.get("date_from") or "9999-99-99")
+def fetch_events(ticker=None):
+    key = os.environ.get("NEWSCIENCE_API_KEY", "").strip()
+    url = f"{API}?format=csv" + ("" if key else "&sample=1") + (f"&ticker={ticker.upper()}" if ticker else "")
+    head = {"User-Agent": "biotech-event-data-example/1.1", **({"Authorization": f"Bearer {key}"} if key else {})}
+    with urllib.request.urlopen(urllib.request.Request(url, headers=head), timeout=30) as answer:
+        rows = list(csv.DictReader(io.StringIO(answer.read().decode())))
+    return [r for r in rows if not ticker or r["ticker"] == ticker.upper()]
 
 
 if __name__ == "__main__":
-    ticker = sys.argv[1] if len(sys.argv) > 1 else None
-    events = fetch_events(ticker=ticker, state="coming")
-    print(f"Upcoming events returned: {len(events)}")
-    for r in events[:15]:
-        print(f"  {r['date_from'] or r['date_words']:12s} | {r['ticker']:5s} | {r['kind']:18s} | {r['drug']} | {r['detail'][:80]}")
+    coming = [r for r in fetch_events(*sys.argv[1:2]) if r["state"] == "coming"]
+    print(len(coming), "events to come")
+    for r in coming[:20]:
+        print(f"{r['date_words'][:24]:24}  {r['ticker']:5}  {r['kind']:17}  {(r['drug'] or r['detail'])[:60]}")
