@@ -1,5 +1,27 @@
 # Biotech event data by stock ticker
 
+## Python SDK & CLI (`newscience`)
+
+Zero-dependency Python 3.9+ SDK and CLI for querying NewScience's live primary-source FDA PDUFA dates, expected 2027 clinical readouts, SEC Form 13F holdings of 82 specialist biotech hedge funds, J.P. Morgan Healthcare Conference 2027 schedules, and the 44-tool Streamable HTTP MCP server (`https://newscience.ac/api/mcp`).
+
+```bash
+pip install newscience
+# or directly from GitHub:
+pip install git+https://github.com/founden-bot/biotech-event-data.git
+```
+
+```python
+import newscience
+
+print(newscience.coverage())          # 655 US-listed biotechs, 4,602 events, 633 priced moves
+print(newscience.fda_decisions())     # 117 pending FDA PDUFA dates with verbatim quotes
+print(newscience.expected_readouts()) # 297 expected 2027 Phase 2/3 clinical readouts
+print(newscience.jpm_schedule())      # Confirmed JPM Healthcare Conference 2027 talks
+print(newscience.mcp_tools())         # 44 live Streamable HTTP MCP tools
+```
+
+Pass `api_key` (or set `NEWSCIENCE_API_KEY`) from [Researcher Pro](https://newscience.ac/pricing#pro) or [Biotech Event Data Institutional](https://newscience.ac/biotech-event-data) to unlock full 3,645-row 13F fund holdings and 4,602-event ticker exports.
+
 FDA decisions, clinical trial results, stopped trials, takeovers, licensing deals and cash runway in one table. Of 4,602 events, 2,829 have a primary stock ticker across 655 US-listed companies. The other 1,773 have no primary ticker. Every row links to its source.
 
 **633 events have stock prices, covering 620 distinct stock returns.** Each priced row gives the dates used for the stock and the comparison fund. These dates can differ. The history includes companies that were later acquired or delisted.
