@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the NewScience Python SDK or biotech event dataset in research or market analysis, please cite it as below."
+title: "NewScience Biotech Event Data & Python SDK"
+version: "0.1.0"
+date-released: "2026-12-30"
+url: "https://newscience.ac/biotech-event-data"
+repository-code: "https://github.com/founden-bot/biotech-event-data"
+doi: "10.5281/zenodo.25789397"
+license: MIT
+authors:
+  - name: "NewScience (O-mega Enterprise, Inc.)"
+keywords:
+  - biotech
+  - fda-pdufa
+  - clinical-trials
+  - sec-13f
+  - jpm-healthcare-conference
