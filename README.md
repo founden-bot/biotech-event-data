@@ -1,5 +1,7 @@
 # Biotech event data by stock ticker
 
+[![PyPI version](https://img.shields.io/pypi/v/newscience)](https://pypi.org/project/newscience/)
+
 ## Python SDK & CLI (`newscience`)
 
 Zero-dependency Python 3.9+ SDK and CLI for querying NewScience's live primary-source FDA PDUFA dates, expected 2027 clinical readouts, SEC Form 13F holdings of 82 specialist biotech hedge funds, J.P. Morgan Healthcare Conference 2027 schedules, and the 44-tool Streamable HTTP MCP server (`https://newscience.ac/api/mcp`).
@@ -7,7 +9,7 @@ Zero-dependency Python 3.9+ SDK and CLI for querying NewScience's live primary-s
 ```bash
 pip install newscience
 # or directly from GitHub:
-pip install git+https://github.com/founden-bot/biotech-event-data.git
+pip install newscience
 ```
 
 ```python
