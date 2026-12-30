@@ -1,86 +1,85 @@
-# Biotech Event Data by Stock Ticker
+# Biotech event data by stock ticker
 
-**Dated biotech and FDA clinical/regulatory events in one flat table, keyed by US stock ticker and SEC number (CIK).**
+FDA decisions, clinical trial results, stopped trials, takeovers, licensing deals and cash runway of 655 US-listed companies in one table: one row per event, keyed by ticker and SEC number (CIK), with a link to the source of each row.
 
-- **JPM Week 2027 planning session (Sun, Jan 10, 1:00-1:20 pm PT):** [Register free on Luma](https://luma.com/mf0yqqii) or open the [self-guided workshop materials](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) (worksheet PDF, coverage CSV, 4-prompt ICS timer) to split overlapping talks and verify Q1 readout/FDA timing wording.
-- [JPM 2027 coverage for analysts and deal teams](https://github.com/founden-bot/jpm-healthcare-conference-2027/blob/main/coverage-2026-12-28.md). Choose by fund or field, then [check upcoming company dates](https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=dataset&utm_campaign=jpm2027_coverage&utm_content=event_data).
-- **Full product page and live preview:** [newscience.ac/biotech-event-data](https://newscience.ac/biotech-event-data)
-- **Compliance and due-diligence answers (20 questions for fund compliance teams):** [newscience.ac/biotech-event-data/due-diligence](https://newscience.ac/biotech-event-data/due-diligence)
-- **Buy on AWS Marketplace (Institutional Feed, up to 10 people of one organization):** [AWS Marketplace listing](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
-- **Self-serve plans (21-day free Researcher Pro trial without a card, $49/month; Institutional Feed $299/month or $2,990/year):** [newscience.ac/pricing](https://newscience.ac/pricing)
-- **API and MCP docs:** [newscience.ac/biotech-data-api](https://newscience.ac/biotech-data-api)
+**613 past FDA dates and trial results also hold what the company's share did**: the closing price before the news and after it, and what biotech shares as a whole did in the same days. Companies that were bought or went bankrupt since are in it.
 
-## What is in this repository
+Free here: every row of 12 companies (AXSM, BEAM, BIIB, FDMT, GILD, INSM, KYMR, RARE, REGN, RXRX, SRPT, VRTX). All companies: [newscience.ac/biotech-event-data](https://newscience.ac/biotech-event-data).
 
-- [`data/biotech-event-data-sample.csv`](data/biotech-event-data-sample.csv): Free sample holding all 145 dated rows for 12 companies, fetched from `https://newscience.ac/api/v1/events?sample=1&format=csv`.
-- [`data/coverage.json`](data/coverage.json): Live ticker and CIK coverage across 559 US-listed companies, fetched from `https://newscience.ac/api/v1/events?view=coverage`.
-- [`examples/fetch_upcoming_catalysts.py`](examples/fetch_upcoming_catalysts.py): Zero-dependency Python 3 script to pull upcoming FDA decisions and trial results from the live API.
+## Load it
 
-## Coverage and methodology
-
-On 28 December 2026 the full table holds **3,771 dated events** (**1,044 still to come**) across **559 US-listed companies** (2,117 events belong to those 559 listed companies; the remaining rows are mostly historical FDA approvals and refusal letters of companies without a current US stock listing).
-
-- **Event kinds:** FDA decision dates (PDUFA) coming and past, new drug approvals since 1985 with days in review, FDA complete response letters (refusals) since 2009 with reason, trial results due and announced, trials stopped early, takeovers, licensing deals, cash runway statements, Nasdaq listing notices and conference talks.
-- **Sources:** FDA, ClinicalTrials.gov, SEC filings, company announcements and published news reports. No material non-public information.
-- **Provenance:** Each event links to its primary source, and most quote the sentence they rest on (historical FDA approvals before 2026 come from the FDA's yearly compilation and carry no verbatim press-release quote). The table names no person.
-- **Point-in-time honesty:** Collection began on 25 December 2026; older rows were read back from their sources, and `known_on` records the day the source made the event public wherever the source gives one. `outcome` records only what that row's own day settled, never future events.
-- **Updates:** ClinicalTrials.gov read every morning; company news and filings updated several times a week. Delivery via JSON/CSV API and change webhooks.
-
-## Sample of covered US-listed companies
-
-| Ticker | SEC CIK | Company | Total events | Upcoming |
-|---|---|---|---|---|
-| AZN | 901832 | AstraZeneca | 80 | 46 |
-| NVS | 1114448 | Novartis | 64 | 1 |
-| MRK | 310158 | Merck | 59 | 6 |
-| JNJ | 200406 | Johnson & Johnson | 55 | 1 |
-| PFE | 78003 | Pfizer | 54 | 0 |
-| SNY | 1121404 | Sanofi | 49 | 8 |
-| BMY | 14272 | Bristol Myers Squibb | 48 | 4 |
-| LLY | 59478 | Eli Lilly | 44 | 0 |
-| GSK | 1131399 | GSK | 42 | 7 |
-| AMGN | 318154 | Amgen | 28 | 0 |
-
-See [`data/coverage.json`](data/coverage.json) for all 559 US-listed tickers.
-
-## Quick start
-
-### Python
-
-```bash
-python3 examples/fetch_upcoming_catalysts.py
-# Or with a Pro / Institutional API key for all 559 tickers:
-NEWSCIENCE_API_KEY=your_key python3 examples/fetch_upcoming_catalysts.py AZN
+```python
+import pandas as pd
+events = pd.read_csv("https://newscience.ac/api/v1/events?sample=1&format=csv")
+events[events.share_change_pct.notna()][["ticker", "drug", "outcome", "share_change_pct", "biotech_shares_change_pct"]]
 ```
 
-### Direct CSV in Google Sheets or Excel
+In Google Sheets:
 
 ```text
 =IMPORTDATA("https://newscience.ac/api/v1/events?sample=1&format=csv")
 ```
 
-### Direct API
+## What the share did
 
-```bash
-# Free 12-company sample (JSON or CSV)
-curl -s "https://newscience.ac/api/v1/events?sample=1"
-curl -s "https://newscience.ac/api/v1/events?sample=1&format=csv"
+The 8 largest moves in the free sample:
 
-# Full coverage list (559 US-listed tickers, free)
-curl -s "https://newscience.ac/api/v1/events?view=coverage"
+| Ticker | Drug | What happened | Days compared | Share | All biotech |
+|---|---|---|---|---|---|
+| AXSM | Auvelity (dextromethorphan and bupropion) | Approved on August 18, 2022, 361 days late | Aug 17, 2022 to Aug 22, 2022 | +49.5% | -4.1% |
+| BIIB | Aduhelm (aducanumab) | Approved on June 7, 2021, on the day | Jun 3, 2021 to Jun 9, 2021 | +49.3% | +5.3% |
+| SAGE | Zurzuvae (zuranolone) | Approved on August 4, 2023, 1 day early | Aug 1, 2023 to Aug 8, 2023 | -47.4% | -4.8% |
+| RARE | apazunersen (GTX-102) | Main goal missed. Phase 3 Aspire, apazunersen (GTX-102) | Aug 27, 2026 to Sep 10, 2026 | -45.2% | -6.9% |
+| SRPT | Elevidys (delandistrogene moxeparvovec) | Approved on June 20, 2024, 1 day early | Jun 14, 2024 to Jun 21, 2024 | +30.8% | +0.7% |
+| RXRX | REC-994 | Trial update. SYCAMORE (Phase 2): development stopped | May 2, 2025 to May 6, 2025 | -27% | -7.6% |
+| RARE | Fayuvi (rebisufligene etisparvovec) | Refused on July 7, 2025, 42 days early | Jul 3, 2025 to Jul 11, 2025 | -26.1% | +2.1% |
+| AXSM | AXS-07 | Refused on April 30, 2022, on the day | Apr 29, 2022 to May 4, 2022 | +21.3% | 0% |
+
+The middle case per outcome, by [`examples/share_moves.py`](examples/share_moves.py) on the free sample. These are mostly large companies, whose shares move little on one drug:
+
+```text
+event            outcome                  rows   share  less biotech
+fda_due_date     approved                   34   +1.1%         +0.4%
+fda_due_date     refused                     8   -1.4%         -0.6%
+trial_result     Early data                  5   -6.0%         -5.2%
+fda_due_date     no answer by that day       2  +23.9%        +23.6%
+trial_result     Trial update                2  -16.5%        -13.0%
+trial_result     Main goal missed            2  -23.3%        -20.7%
+trial_result     Later follow-up             1   -0.8%         +2.9%
 ```
 
-## Licence and terms
+For smaller companies, decision by decision since 2019: [what an FDA decision does to the share price](https://newscience.ac/fda-decision-stock-price).
 
-The free 12-company sample and coverage file are free to inspect and test. Institutional Feed ($299/month or $2,990/year, available directly at [newscience.ac/pricing](https://newscience.ac/pricing) or on [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)) covers up to 10 people of one organization, including use in internal research and quantitative models. This is not investment or medical advice.
+## What the columns mean
 
-- **Zenodo Open Dataset (CC BY 4.0, 1,458 FDA Approvals + 6 Modalities):** https://zenodo.org/record/25724750 (`10.5281/zenodo.25724750`)
+- `known_on`: the day the source made it public. Filter on it to see only what was known on a past day. Empty where the source gives no such day, as for FDA refusal letters.
+- `outcome`: what that row's own day settled. What came later stands in `detail`.
+- `share_*`: always what came after the news. Test with it, never select on it.
+- All 32 columns are explained on [the data page](https://newscience.ac/biotech-event-data#columns).
 
-## JPM Healthcare Conference 2027 Peer Comparison & Trial Completion Shifts
+The collection began on December 25, 2026. Older rows were read back from their sources. New drug approvals go back to 1985, FDA refusal letters to 2009, the days the FDA was due to decide to 2019, most other events to 2026. Share prices come from the SEC's public files of undelivered shares, which miss some days: a row without a price there is left empty.
 
-Compare 3 to 15 competing biotech companies, stock tickers, or AI-designed clinical drugs side by side on live ClinicalTrials.gov primary completion date shifts, sponsor historical on-time rates, upcoming 2027 FDA PDUFA dates, and JPM 2027 presentation slots:
+## Files
 
-- **Interactive peer builder (Excel, CSV, PDF & live catalyst alerts):** [https://newscience.ac/diligence-brief](https://newscience.ac/diligence-brief)
-- **12 curated JPM 2027 sector peer slates (Big Pharma, FDA Catalysts, AI Drug Discovery, Obesity/GLP-1, Gene Editing, Oncology/ADCs, Immunology, Rare Disease, Neurology/CNS, Radiopharma, Mid-Cap Biotech, RNA/siRNA):** [GitHub Releases](https://github.com/founden-bot/jpm-healthcare-conference-2027/releases)
-- **Citable open dataset (CC BY 4.0, 358 NCT shifts & 82 biotech funds):** [Zenodo DOI 10.5281/zenodo.25732663](https://doi.org/10.5281/zenodo.25732663)
-- **Institutional Biotech Event Data Feed & AWS Marketplace:** [https://newscience.ac/biotech-event-data](https://newscience.ac/biotech-event-data) | [AWS Marketplace](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
+- [`data/biotech-event-data-sample.csv`](data/biotech-event-data-sample.csv): the free sample, 219 rows on Dec 30, 2026
+- [`data/coverage.json`](data/coverage.json): the 655 listed companies with their number of events, 2,830 in all and 1,013 still to come
+- [`examples/fetch_upcoming_catalysts.py`](examples/fetch_upcoming_catalysts.py): what is coming, for one ticker or all
+- [`examples/share_moves.py`](examples/share_moves.py): what the share did, per outcome
+
+## In the J.P. Morgan week (January 11 to 14, 2027)
+
+- [The schedule](https://github.com/founden-bot/jpm-healthcare-conference-2027): who speaks when, with what each company has coming
+- [What biotech shares did in each of these weeks since 2007](https://newscience.ac/biotech-stocks-jpm-week)
+
+## Open copies to cite (CC BY 4.0)
+
+- FDA decisions since 2019 and the share price: [doi.org/10.5281/zenodo.25776803](https://doi.org/10.5281/zenodo.25776803)
+- FDA approvals of new drugs since 1985: [doi.org/10.5281/zenodo.25724750](https://doi.org/10.5281/zenodo.25724750)
+
+## All companies, and use in your firm
+
+- One person: [Researcher Pro](https://newscience.ac/pricing), free for 21 days without a card, then $49 a month
+- Up to 10 people of one organization, use in your own models included: $299 a month or $2,990 a year, [by card or invoice](https://newscience.ac/pricing) or [on your AWS bill](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
+- [What a compliance team asks](https://newscience.ac/biotech-event-data/due-diligence): sources, inside information, licence
+
+The sample and the list of companies are free to use and test. This is not investment or medical advice. A mistake? Open an issue with the row's `id`, and we correct it the same day.
