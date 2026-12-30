@@ -1,10 +1,10 @@
 # Biotech event data by stock ticker
 
-FDA decisions, clinical trial results, stopped trials, takeovers, licensing deals and cash runway of 655 US-listed companies in one table: one row per event, keyed by ticker and SEC number (CIK), with a link to the source of each row.
+FDA decisions, clinical trial results, stopped trials, takeovers, licensing deals and cash runway in one table. Of 4,602 events, 2,829 have a primary stock ticker across 655 US-listed companies. The other 1,773 have no primary ticker. Every row links to its source.
 
-The full file has 4,602 events. **633 events have stock prices, covering 620 distinct stock returns.** Each priced row gives the dates used for the stock and the comparison fund. These dates can differ. The history includes companies that were later acquired or delisted.
+**633 events have stock prices, covering 620 distinct stock returns.** Each priced row gives the dates used for the stock and the comparison fund. These dates can differ. The history includes companies that were later acquired or delisted.
 
-The free sample includes 218 events involving 12 companies (AXSM, BEAM, BIIB, FDMT, GILD, INSM, KYMR, RARE, REGN, RXRX, SRPT, VRTX). A company may be the other party in a deal or drug partnership. The price always belongs to `share_ticker`. [See all companies and download options](https://newscience.ac/biotech-event-data).
+The free sample includes 218 events involving 12 companies (AXSM, BEAM, BIIB, FDMT, GILD, INSM, KYMR, RARE, REGN, RXRX, SRPT, VRTX). A company may be the other party in a deal or drug partnership. The price always belongs to `share_ticker`. [Download the sample or get the full CSV](https://newscience.ac/biotech-event-data).
 
 ## Load it
 
@@ -55,7 +55,7 @@ For smaller companies, decision by decision since 2019: [what an FDA decision do
 
 ## What the columns mean
 
-- `known_on`: the day the source made it public. Filter on it to see only what was known on a past day. Empty where the source gives no such day, as for FDA refusal letters.
+- `known_on` gives the day the source made the event public. Exclude rows with missing or later dates when testing a strategy for a past day. Outcomes, later prices and share sales can become known after the event.
 - `outcome`: what that row's own day settled. What came later stands in `detail`.
 - `share_from` and `share_to`: dates of the actual closing prices used. The return is 100 times the price change divided by the earlier price. Treat returns and later share sales as outcomes when testing a rule against history.
 - `biotech_fund`, `biotech_from` and `biotech_to` identify the comparison fund and its actual closing dates. When a fund price is missing, the calculation uses nearby trading days. Filter for matching dates if your analysis requires the same period.
@@ -82,7 +82,7 @@ The collection began on December 25, 2026. Older rows were read back from their 
 
 ## All companies, and use in your firm
 
-- One person: [Researcher Pro](https://newscience.ac/pricing), free for 21 days without a card, then $49 a month
+- For one person, [try Researcher Pro](https://newscience.ac/biotech-event-data#price) free for 21 days. It ends automatically unless you add a card to continue at $49 a month.
 - Up to 10 people of one organization, use in your own models included: $299 a month or $2,990 a year, [by card or invoice](https://newscience.ac/pricing) or [on your AWS bill](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
 - [What a compliance team asks](https://newscience.ac/biotech-event-data/due-diligence): sources, inside information, licence
 
