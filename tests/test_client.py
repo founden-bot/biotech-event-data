@@ -1,8 +1,27 @@
 import unittest
-from newscience import NewScience, coverage, fda_decisions, expected_readouts, mcp_tools
+from newscience import (
+    NewScience,
+    coverage,
+    discoveries,
+    evaluate_paper,
+    expected_readouts,
+    fda_decisions,
+    mcp_tools,
+)
 
 
 class TestNewScienceLive(unittest.TestCase):
+    def test_evaluate_paper_doi(self):
+        ev = evaluate_paper("10.1038/s41586-021-03819-2")
+        self.assertIn("ndi", ev)
+        self.assertGreater(ev["ndi"]["total_score"], 50)
+        self.assertIn("paper", ev)
+
+    def test_discoveries_cross_discipline(self):
+        res = discoveries(limit=5)
+        items = res.get("discoveries", res.get("items", []))
+        self.assertGreaterEqual(len(items), 1)
+
     def test_coverage(self):
         c = coverage()
         self.assertGreater(c["total"], 500)
@@ -23,7 +42,9 @@ class TestNewScienceLive(unittest.TestCase):
 
     def test_mcp_tools(self):
         tools = mcp_tools()
-        self.assertGreaterEqual(len(tools), 30)
+        self.assertGreaterEqual(len(tools), 40)
+        names = {t.get("name") for t in tools}
+        self.assertIn("evaluate_paper", names)
 
 
 if __name__ == "__main__":

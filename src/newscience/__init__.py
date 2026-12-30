@@ -1,6 +1,7 @@
-"""NewScience Python SDK for primary-source biotech catalysts, FDA PDUFA dates,
-ClinicalTrials.gov readouts, SEC Form 13F biotech hedge fund holdings, and
-J.P. Morgan Healthcare Conference 2027 schedules.
+"""NewScience Python SDK for cross-disciplinary AI scientific discovery verification
+(live DOI/arXiv NDI v2.4 paper evaluation, 8-discipline 5-layer provenance) and
+primary-source biotech catalysts, FDA PDUFA dates, ClinicalTrials.gov readouts,
+SEC Form 13F biotech hedge fund holdings, and JPM 2027 schedules.
 """
 
 from .client import (
@@ -12,6 +13,9 @@ from .client import (
     catalysts,
     coverage,
     database_prices,
+    discoveries,
+    discovery,
+    evaluate_paper,
     events,
     expected_readouts,
     fda_decisions,
@@ -24,16 +28,21 @@ from .client import (
     mcp_tools,
     partner_seekers,
     patent_expirations,
+    references,
     stock_screener,
     trial_delays,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 __all__ = [
     "__version__",
     "DEFAULT_BASE_URL",
     "NewScience",
     "NewScienceError",
+    "evaluate_paper",
+    "discoveries",
+    "discovery",
+    "references",
     "coverage",
     "jpm_schedule",
     "jpm_week_events",

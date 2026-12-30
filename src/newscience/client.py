@@ -10,7 +10,7 @@ import urllib.request
 from typing import Any, Dict, List, Optional
 
 DEFAULT_BASE_URL = "https://newscience.ac"
-USER_AGENT = "newscience-python/0.1.0 (+https://newscience.ac)"
+USER_AGENT = "newscience-python/0.2.0 (+https://newscience.ac)"
 
 
 class NewScienceError(RuntimeError):
@@ -69,6 +69,53 @@ class NewScience:
             raise NewScienceError(f"HTTP {exc.code} for {url}: {body[:240]}", status=exc.code, body=body) from exc
         except urllib.error.URLError as exc:
             raise NewScienceError(f"Connection error for {url}: {exc}") from exc
+
+
+    def post(self, path: str, body: Dict[str, Any]) -> Any:
+        """Issue a POST JSON request to a NewScience API path."""
+        url = f"{self.base_url}/{path.lstrip('/')}"
+        payload = json.dumps(body).encode("utf-8")
+        headers = self._headers({"Content-Type": "application/json"})
+        req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+                raw = resp.read().decode("utf-8")
+                return json.loads(raw)
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", "ignore")
+            raise NewScienceError(f"HTTP {exc.code} for {url}: {err_body[:240]}", status=exc.code, body=err_body) from exc
+        except urllib.error.URLError as exc:
+            raise NewScienceError(f"Connection error for {url}: {exc}") from exc
+
+    # --- Cross-disciplinary AI scientific discovery & live paper evaluation ---
+
+    def evaluate_paper(self, identifier: str) -> Dict[str, Any]:
+        """Evaluate any scientific paper live by DOI or arXiv ID (NDI v2.4 Day-0 & Mature modes)."""
+        if not identifier or not identifier.strip():
+            raise ValueError("Provide a non-empty DOI or arXiv identifier.")
+        return self.post("/api/v1/evaluate-paper", {"identifier": identifier.strip()})
+
+    def discoveries(
+        self,
+        discipline: Optional[str] = None,
+        query: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> Dict[str, Any]:
+        """Search NewScience's 8-discipline AI scientific discovery registry with 5-layer provenance."""
+        return self.get(
+            "/api/v1/discoveries",
+            {"discipline": discipline, "q": query, "limit": limit},
+        )
+
+    def discovery(self, slug: str) -> Dict[str, Any]:
+        """Fetch full 5-layer provenance claims, prior-art lineage edges, and score breakdown for a discovery slug."""
+        if not slug or not slug.strip():
+            raise ValueError("Provide a non-empty discovery slug.")
+        return self.get(f"/api/v1/discoveries/{urllib.parse.quote(slug.strip())}")
+
+    def references(self) -> Dict[str, Any]:
+        """Return canonical Layer-0 definitions and Layer-1 primary scholarly authorities."""
+        return self.get("/api/v1/references")
 
     # --- High-level biotech & JPM 2027 endpoints ---
 
@@ -263,3 +310,23 @@ def mcp_tools() -> List[Dict[str, Any]]:
 
 def mcp_call(name: str, arguments: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     return _default().mcp_call(name=name, arguments=arguments)
+
+
+def evaluate_paper(identifier: str) -> Dict[str, Any]:
+    return _default().evaluate_paper(identifier=identifier)
+
+
+def discoveries(
+    discipline: Optional[str] = None,
+    query: Optional[str] = None,
+    limit: Optional[int] = None,
+) -> Dict[str, Any]:
+    return _default().discoveries(discipline=discipline, query=query, limit=limit)
+
+
+def discovery(slug: str) -> Dict[str, Any]:
+    return _default().discovery(slug=slug)
+
+
+def references() -> Dict[str, Any]:
+    return _default().references()

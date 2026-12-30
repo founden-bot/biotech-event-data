@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "newscience"
-version = "0.1.0"
-description = "Zero-dependency Python SDK and CLI for NewScience primary-source biotech catalyst, FDA PDUFA, ClinicalTrials.gov, SEC Form 13F biotech fund, and JPM 2027 conference data."
+version = "0.2.0"
+description = "Zero-dependency Python SDK and CLI for NewScience: live DOI/arXiv scientific paper evaluation (NDI v2.4), 8-discipline AI discovery lineage, and primary-source biotech catalyst & FDA PDUFA data."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.9"
@@ -13,6 +13,13 @@ authors = [
     {name = "NewScience (O-mega Enterprise, Inc.)", email = "hello@newscience.ac"}
 ]
 keywords = [
+    "ai-for-science",
+    "scientific-discovery",
+    "metascience",
+    "citation-analysis",
+    "arxiv",
+    "doi",
+    "materials-science",
     "biotech",
     "pharma",
     "fda",
@@ -20,9 +27,7 @@ keywords = [
     "clinical-trials",
     "jpm-healthcare-conference",
     "sec-13f",
-    "biotech-catalysts",
     "mcp",
-    "drug-pipeline",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -36,12 +41,16 @@ classifiers = [
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Scientific/Engineering :: Bio-Informatics",
     "Topic :: Office/Business :: Financial :: Investment",
 ]
 
 [project.urls]
 Homepage = "https://newscience.ac"
+Discoveries = "https://newscience.ac/discoveries"
+Validation = "https://newscience.ac/validation"
 Documentation = "https://newscience.ac/biotech-event-data"
 Repository = "https://github.com/founden-bot/biotech-event-data"
 "JPM 2027 Catalysts" = "https://newscience.ac/jpm-healthcare-conference-2027/catalysts"

@@ -1,4 +1,4 @@
-"""Command-line interface for NewScience primary-source biotech intelligence."""
+"""Command-line interface for NewScience cross-disciplinary scientific discovery and biotech intelligence."""
 
 from __future__ import annotations
 
@@ -13,10 +13,21 @@ from .client import NewScience, NewScienceError
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="newscience",
-        description="Query primary-source FDA PDUFA dates, 2027 biotech catalysts, SEC Form 13F biotech fund holdings, and JPM 2027 schedules from newscience.ac.",
+        description="Evaluate any DOI or arXiv paper live (NDI v2.4), search 8-discipline AI scientific discoveries, and query primary-source FDA PDUFA dates, biotech catalysts, and SEC 13F fund holdings from newscience.ac.",
     )
     parser.add_argument("--api-key", default=None, help="Optional NewScience API key (or set NEWSCIENCE_API_KEY)")
     sub = parser.add_subparsers(dest="command", required=True)
+
+    evp = sub.add_parser("evaluate", help="Evaluate any scientific paper live by DOI or arXiv ID (NDI v2.4)")
+    evp.add_argument("identifier", help="DOI (e.g. 10.1038/s41586-021-03819-2) or arXiv ID (e.g. 2501.12948)")
+
+    disc = sub.add_parser("discoveries", help="Search 8-discipline AI scientific discoveries with 5-layer provenance")
+    disc.add_argument("--discipline", default=None, help="Discipline slug (e.g. materials-chemistry, biology-medicine, physics-fusion)")
+    disc.add_argument("--query", default=None, help="Keyword or DOI search filter")
+    disc.add_argument("--limit", type=int, default=10, help="Maximum discoveries to return")
+
+    dd = sub.add_parser("discovery", help="Fetch full 5-layer claims and prior-art lineage for a discovery slug")
+    dd.add_argument("slug", help="Canonical discovery slug")
 
     sub.add_parser("coverage", help="Show live ticker, event, and share-move coverage")
     sub.add_parser("jpm", help="Fetch J.P. Morgan Healthcare Conference 2027 confirmed schedule")
@@ -34,7 +45,13 @@ def main(argv: Optional[List[str]] = None) -> int:
     args = parser.parse_args(argv)
     client = NewScience(api_key=args.api_key)
     try:
-        if args.command == "coverage":
+        if args.command == "evaluate":
+            out = client.evaluate_paper(args.identifier)
+        elif args.command == "discoveries":
+            out = client.discoveries(discipline=args.discipline, query=args.query, limit=args.limit)
+        elif args.command == "discovery":
+            out = client.discovery(args.slug)
+        elif args.command == "coverage":
             out = client.coverage()
         elif args.command == "jpm":
             out = client.jpm_schedule()
@@ -55,14 +72,13 @@ def main(argv: Optional[List[str]] = None) -> int:
         else:
             parser.error(f"Unknown command: {args.command}")
             return 2
-        try:
-            print(json.dumps(out, indent=2))
-        except BrokenPipeError:
-            pass
-        return 0
-    except NewScienceError as exc:
+    except (NewScienceError, ValueError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
+
+    json.dump(out, sys.stdout, indent=2)
+    sys.stdout.write("\n")
+    return 0
 
 
 if __name__ == "__main__":

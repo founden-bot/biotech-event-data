@@ -1,5 +1,35 @@
 # Biotech event data by stock ticker
 
+## New in `newscience 0.2.0`: Live DOI/arXiv Paper Evaluation & 8-Discipline AI Discovery Lineage
+
+Evaluate any scientific paper live with NewScience's NDI v2.4 horizon-aware engine (Day-0 structural forensics or Mature full-context mode) and search 246+ verified AI-accelerated discoveries across 8 scientific disciplines (Biology & Medicine, Materials & Chemistry, Physics & Fusion, Earth & Climate, Mathematics & Algorithms, Neuroscience, Astronomy & Astrophysics, Computer Systems):
+
+```python
+import newscience
+
+# Evaluate any DOI or arXiv paper live (no API key required)
+ev = newscience.evaluate_paper("10.1038/s41586-021-03819-2")
+print(ev["algorithm_version"], ev["ndi"]["horizon_mode"], ev["ndi"]["total_score"])
+
+# Search 8-discipline discoveries with 5-layer primary-source provenance
+mat = newscience.discoveries(discipline="materials-chemistry", limit=5)
+```
+
+Or from the command line:
+
+```bash
+pip install --upgrade newscience
+newscience evaluate 10.1038/s41586-021-03819-2
+newscience discoveries --discipline materials-chemistry --limit 5
+```
+
+- Live web evaluator & registry: https://newscience.ac/discoveries
+- Pre-registered CC BY 4.0 blinded validation kit: https://newscience.ac/validation (Zenodo `doi:10.5281/zenodo.25804151`, OSF `doi:10.17605/OSF.IO/9ER4V`)
+- Streamable HTTP MCP server: `https://newscience.ac/api/mcp` and `https://newscience.ac/api/mcp/scientific-discovery`
+
+---
+
+
 [![PyPI version](https://img.shields.io/pypi/v/newscience)](https://pypi.org/project/newscience/)
 
 ## Python SDK & CLI (`newscience`)
