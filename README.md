@@ -148,3 +148,8 @@ NewScience cross-referenced 144 confirmed JPM 2027 talks against this event tabl
 - **34 catalyst-heavy JPM 2027 presenters + 10-slide PDF deck (CC BY 4.0, DataCite DOI):** https://doi.org/10.5281/zenodo.25789397
 - **Most widely held JPM 2027 catalyst presenters across 82 specialist biotech funds:** [founden-bot/biotech-fund-holdings](https://github.com/founden-bot/biotech-fund-holdings/blob/main/jpm-2027-most-held-catalysts.md)
 - **JPM 2027 Team Briefing Book ($149 once for the whole team, PDF + Excel updated daily through Jan 14, free Vertex sample PDF & Excel overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_event_data#team
+## Official MCP Registry Servers (Live, Zero-Auth Streamable HTTP)
+
+- **`ac.newscience/scientific-discovery-evaluator`** (`v1.0.0`): `https://newscience.ac/api/mcp/scientific-discovery` (`evaluate_paper`, `search_discoveries`, `get_discovery_lineage`)
+- **`ac.newscience/clinical-evidence`** (`v1.15.0`): `https://newscience.ac/api/mcp` (47 clinical, FDA, JPM 2027, and cross-discipline scientific discovery tools)
+- **Pre-Registered 8-Discipline Blinded Validation Kit:** `doi:10.5281/zenodo.25804151`, `doi:10.17605/OSF.IO/9ER4V`, interactive workbench `https://newscience.ac/validation`
