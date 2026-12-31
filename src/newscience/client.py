@@ -10,7 +10,7 @@ import urllib.request
 from typing import Any, Dict, List, Optional
 
 DEFAULT_BASE_URL = "https://newscience.ac"
-USER_AGENT = "newscience-python/0.2.0 (+https://newscience.ac)"
+USER_AGENT = "newscience-python/0.3.0 (+https://newscience.ac)"
 
 
 class NewScienceError(RuntimeError):
@@ -35,7 +35,7 @@ class NewScience:
         self,
         api_key: Optional[str] = None,
         base_url: str = DEFAULT_BASE_URL,
-        timeout: float = 20.0,
+        timeout: float = 45.0,
     ) -> None:
         self.api_key = api_key if api_key is not None else os.environ.get("NEWSCIENCE_API_KEY")
         self.base_url = base_url.rstrip("/")
@@ -71,16 +71,19 @@ class NewScience:
             raise NewScienceError(f"Connection error for {url}: {exc}") from exc
 
 
-    def post(self, path: str, body: Dict[str, Any]) -> Any:
+    def post(self, path: str, body: Dict[str, Any], expect_text: bool = False) -> Any:
         """Issue a POST JSON request to a NewScience API path."""
         url = f"{self.base_url}/{path.lstrip('/')}"
         payload = json.dumps(body).encode("utf-8")
-        headers = self._headers({"Content-Type": "application/json"})
+        extra = {"Content-Type": "application/json"}
+        if expect_text:
+            extra["Accept"] = "text/markdown, text/csv, text/plain, */*"
+        headers = self._headers(extra)
         req = urllib.request.Request(url, data=payload, headers=headers, method="POST")
         try:
             with urllib.request.urlopen(req, timeout=self.timeout) as resp:
                 raw = resp.read().decode("utf-8")
-                return json.loads(raw)
+                return raw if expect_text else json.loads(raw)
         except urllib.error.HTTPError as exc:
             err_body = exc.read().decode("utf-8", "ignore")
             raise NewScienceError(f"HTTP {exc.code} for {url}: {err_body[:240]}", status=exc.code, body=err_body) from exc
@@ -90,10 +93,42 @@ class NewScience:
     # --- Cross-disciplinary AI scientific discovery & live paper evaluation ---
 
     def evaluate_paper(self, identifier: str) -> Dict[str, Any]:
-        """Evaluate any scientific paper live by DOI or arXiv ID (NDI v2.4 Day-0 & Mature modes)."""
+        """Evaluate any scientific paper live by DOI or arXiv ID (NDI v2.5.3 Day-0, Mature & Depth-1 Retraction Watch modes)."""
         if not identifier or not identifier.strip():
             raise ValueError("Provide a non-empty DOI or arXiv identifier.")
         return self.post("/api/v1/evaluate-paper", {"identifier": identifier.strip()})
+
+    def evaluate_portfolio(
+        self,
+        identifiers: Optional[List[str]] = None,
+        text: Optional[str] = None,
+        portfolio_name: Optional[str] = None,
+        format: str = "json",
+    ) -> Any:
+        """Audit a multi-paper portfolio of DOIs, arXiv IDs, or BibTeX entries for Depth-1 retracted/disputed foundations.
+
+        Returns a structured JSON dict when ``format="json"`` (default), or an IC-ready Markdown/CSV string
+        when ``format`` is ``"markdown"``, ``"md"``, or ``"csv"``. Free tier evaluates up to 5 papers per batch;
+        Pro and Institutional API keys unlock up to 25 papers per batch.
+        """
+        fmt = (format or "json").strip().lower()
+        if fmt not in ("json", "markdown", "md", "csv"):
+            raise ValueError("format must be one of: json, markdown, md, csv")
+        payload: Dict[str, Any] = {"format": fmt}
+        if identifiers is not None:
+            if isinstance(identifiers, str):
+                payload["identifiers"] = [identifiers]
+            else:
+                cleaned = [str(x).strip() for x in identifiers if str(x).strip()]
+                if cleaned:
+                    payload["identifiers"] = cleaned
+        if text and text.strip():
+            payload["text"] = text
+        if "identifiers" not in payload and "text" not in payload:
+            raise ValueError("Provide at least one DOI/arXiv identifier in identifiers or raw BibTeX/text in text.")
+        if portfolio_name and portfolio_name.strip():
+            payload["portfolio_name"] = portfolio_name.strip()
+        return self.post("/api/v1/evaluate-portfolio", payload, expect_text=(fmt in ("markdown", "md", "csv")))
 
     def discoveries(
         self,
@@ -330,3 +365,17 @@ def discovery(slug: str) -> Dict[str, Any]:
 
 def references() -> Dict[str, Any]:
     return _default().references()
+
+
+def evaluate_portfolio(
+    identifiers: Optional[List[str]] = None,
+    text: Optional[str] = None,
+    portfolio_name: Optional[str] = None,
+    format: str = "json",
+) -> Any:
+    return _default().evaluate_portfolio(
+        identifiers=identifiers,
+        text=text,
+        portfolio_name=portfolio_name,
+        format=format,
+    )
