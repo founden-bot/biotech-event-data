@@ -15,7 +15,7 @@ audit = newscience.evaluate_portfolio(
     identifiers=["10.1038/s41586-021-03819-2", "10.1038/nature25792"],
     portfolio_name="Q1 Diligence Screen",
 )
-print(audit["summary"]["integrity_grade"], audit["summary"]["critical_risk_count"], audit["summary"]["tainted_foundation_papers_count"])
+print(audit["summary"]["integrity_grade"], audit["summary"]["critical_risk_count"])
 
 # Export an Investment Committee Markdown dossier directly
 md_dossier = newscience.evaluate_portfolio(
@@ -45,7 +45,6 @@ newscience discoveries --discipline materials-chemistry --limit 5
 - Live web evaluator, Portfolio Audit tab & 360-discovery registry: https://newscience.ac/discoveries
 - Pre-registered CC BY 4.0 blinded validation kit & 3 vertical proof dossiers: https://newscience.ac/validation | https://github.com/founden-bot/ndi-blinded-validation-kit (Zenodo `doi:10.5281/zenodo.25804151`, OSF `doi:10.17605/OSF.IO/9ER4V`)
 - Streamable HTTP MCP servers: `https://newscience.ac/api/mcp` and `https://newscience.ac/api/mcp/scientific-discovery`
-- Runnable Google Colab notebook, BibTeX sample, LangChain/Claude/OpenAI agent wrappers & one-click MCP configs: [examples/portfolio-diligence/](examples/portfolio-diligence/) ([Open in Colab](https://colab.research.google.com/github/founden-bot/biotech-event-data/blob/main/examples/portfolio-diligence/portfolio_due_diligence_colab.ipynb))
 ---
 
 
