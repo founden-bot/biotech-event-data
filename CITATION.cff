@@ -1,17 +1,19 @@
 cff-version: 1.2.0
-message: "If you use the NewScience Python SDK or biotech event dataset in research or market analysis, please cite it as below."
-title: "NewScience Biotech Event Data & Python SDK"
-version: "0.1.0"
-date-released: "2026-12-30"
-url: "https://newscience.ac/biotech-event-data"
+message: "If you use the NewScience Python SDK, Streamable HTTP MCP server, or Portfolio Due-Diligence Cookbook, please cite it as below."
+title: "NewScience Python SDK, Streamable HTTP MCP & Scientific Portfolio Due-Diligence Cookbook"
+version: "0.3.0"
+doi: "10.5281/zenodo.25818126"
+date-released: "2026-12-31"
+license: "MIT"
+url: "https://newscience.ac/discoveries"
 repository-code: "https://github.com/founden-bot/biotech-event-data"
-doi: "10.5281/zenodo.25789397"
-license: MIT
 authors:
   - name: "NewScience (O-mega Enterprise, Inc.)"
+    website: "https://newscience.ac"
 keywords:
-  - biotech
-  - fda-pdufa
-  - clinical-trials
-  - sec-13f
-  - jpm-healthcare-conference
+  - "scientific due diligence"
+  - "retraction watch"
+  - "model context protocol"
+  - "metascience"
+  - "python sdk"
+  - "biotech event data"
