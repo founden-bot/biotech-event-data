@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from pathlib import Path
 from typing import List, Optional
 
 from .client import NewScience, NewScienceError
@@ -13,13 +14,19 @@ from .client import NewScience, NewScienceError
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="newscience",
-        description="Evaluate any DOI or arXiv paper live (NDI v2.4), search 8-discipline AI scientific discoveries, and query primary-source FDA PDUFA dates, biotech catalysts, and SEC 13F fund holdings from newscience.ac.",
+        description="Evaluate any DOI/arXiv paper or multi-paper BibTeX/DOI portfolio live (NDI v2.5.3 + Depth-1 Retraction Watch lineage), search 360+ 8-discipline AI scientific discoveries, and query primary-source biotech catalyst data from newscience.ac.",
     )
     parser.add_argument("--api-key", default=None, help="Optional NewScience API key (or set NEWSCIENCE_API_KEY)")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    evp = sub.add_parser("evaluate", help="Evaluate any scientific paper live by DOI or arXiv ID (NDI v2.4)")
-    evp.add_argument("identifier", help="DOI (e.g. 10.1038/s41586-021-03819-2) or arXiv ID (e.g. 2501.12948)")
+    evp = sub.add_parser("evaluate", help="Evaluate any scientific paper live by DOI or arXiv ID (NDI v2.5.3)")
+    evp.add_argument("identifier", help="DOI (e.g. 10.1038/s41586-021-03819-2) or arXiv ID (e.g. 2612.46947)")
+
+    pf = sub.add_parser("portfolio", help="Audit a multi-paper portfolio of DOIs, arXiv IDs, or BibTeX for Depth-1 retracted/disputed foundations")
+    pf.add_argument("identifiers", nargs="*", help="One or more DOIs or arXiv IDs")
+    pf.add_argument("--bibtex", default=None, help="Path to a .bib or text file containing DOIs/arXiv IDs (use '-' for stdin)")
+    pf.add_argument("--name", default=None, help="Optional portfolio label for IC dossier export")
+    pf.add_argument("--format", default="json", choices=["json", "markdown", "md", "csv"], help="Output format (default: json)")
 
     disc = sub.add_parser("discoveries", help="Search 8-discipline AI scientific discoveries with 5-layer provenance")
     disc.add_argument("--discipline", default=None, help="Discipline slug (e.g. materials-chemistry, biology-medicine, physics-fusion)")
@@ -47,6 +54,21 @@ def main(argv: Optional[List[str]] = None) -> int:
     try:
         if args.command == "evaluate":
             out = client.evaluate_paper(args.identifier)
+        elif args.command == "portfolio":
+            raw_text = None
+            if args.bibtex:
+                raw_text = sys.stdin.read() if args.bibtex == "-" else Path(args.bibtex).read_text(encoding="utf-8")
+            out = client.evaluate_portfolio(
+                identifiers=args.identifiers or None,
+                text=raw_text,
+                portfolio_name=args.name,
+                format=args.format,
+            )
+            if isinstance(out, str):
+                sys.stdout.write(out)
+                if not out.endswith("\n"):
+                    sys.stdout.write("\n")
+                return 0
         elif args.command == "discoveries":
             out = client.discoveries(discipline=args.discipline, query=args.query, limit=args.limit)
         elif args.command == "discovery":
@@ -72,7 +94,7 @@ def main(argv: Optional[List[str]] = None) -> int:
         else:
             parser.error(f"Unknown command: {args.command}")
             return 2
-    except (NewScienceError, ValueError) as exc:
+    except (NewScienceError, ValueError, OSError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 1
 
