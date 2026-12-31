@@ -1,13 +1,53 @@
+import io
+import json
 import unittest
+from unittest.mock import patch
+
 from newscience import (
     NewScience,
+    __version__,
     coverage,
     discoveries,
     evaluate_paper,
+    evaluate_portfolio,
     expected_readouts,
     fda_decisions,
     mcp_tools,
 )
+from newscience.cli import main as cli_main
+
+
+class TestNewSciencePortfolioUnit(unittest.TestCase):
+    def test_version(self):
+        self.assertEqual(__version__, "0.3.0")
+
+    def test_portfolio_payload_and_formats(self):
+        client = NewScience()
+        with patch.object(client, "post", return_value={"summary": {"integrity_grade": "A"}}) as m:
+            res = client.evaluate_portfolio(
+                identifiers=["10.1038/s41586-021-03819-2"],
+                portfolio_name="Unit Test",
+                format="json",
+            )
+            self.assertEqual(res["summary"]["integrity_grade"], "A")
+            m.assert_called_once_with(
+                "/api/v1/evaluate-portfolio",
+                {
+                    "format": "json",
+                    "identifiers": ["10.1038/s41586-021-03819-2"],
+                    "portfolio_name": "Unit Test",
+                },
+                expect_text=False,
+            )
+
+    def test_portfolio_markdown_cli(self):
+        with patch.object(NewScience, "evaluate_portfolio", return_value="# Portfolio Report\n") as m:
+            buf = io.StringIO()
+            with patch("sys.stdout", buf):
+                rc = cli_main(["portfolio", "10.1038/s41586-021-03819-2", "--format", "markdown", "--name", "Demo"])
+            self.assertEqual(rc, 0)
+            self.assertIn("# Portfolio Report", buf.getvalue())
+            m.assert_called_once()
 
 
 class TestNewScienceLive(unittest.TestCase):
