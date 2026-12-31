@@ -1,5 +1,6 @@
 """NewScience Python SDK for cross-disciplinary AI scientific discovery verification
-(live DOI/arXiv NDI v2.4 paper evaluation, 8-discipline 5-layer provenance) and
+(live DOI/arXiv NDI v2.5.3 paper evaluation, multi-paper portfolio due diligence with
+Depth-1 Retraction Watch foundation auditing, 8-discipline 5-layer provenance) and
 primary-source biotech catalysts, FDA PDUFA dates, ClinicalTrials.gov readouts,
 SEC Form 13F biotech hedge fund holdings, and JPM 2027 schedules.
 """
@@ -16,6 +17,7 @@ from .client import (
     discoveries,
     discovery,
     evaluate_paper,
+    evaluate_portfolio,
     events,
     expected_readouts,
     fda_decisions,
@@ -33,13 +35,14 @@ from .client import (
     trial_delays,
 )
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 __all__ = [
     "__version__",
     "DEFAULT_BASE_URL",
     "NewScience",
     "NewScienceError",
     "evaluate_paper",
+    "evaluate_portfolio",
     "discoveries",
     "discovery",
     "references",
