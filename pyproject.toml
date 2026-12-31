@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "newscience"
-version = "0.2.0"
-description = "Zero-dependency Python SDK and CLI for NewScience: live DOI/arXiv scientific paper evaluation (NDI v2.4), 8-discipline AI discovery lineage, and primary-source biotech catalyst & FDA PDUFA data."
+version = "0.3.0"
+description = "Zero-dependency Python SDK and CLI for NewScience: live DOI/arXiv paper & multi-paper portfolio due diligence (NDI v2.5.3 + Depth-1 Retraction Watch foundation audit), 8-discipline AI discovery lineage, and primary-source biotech catalyst data."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.9"
@@ -16,9 +16,12 @@ keywords = [
     "ai-for-science",
     "scientific-discovery",
     "metascience",
+    "retraction-watch",
+    "due-diligence",
     "citation-analysis",
     "arxiv",
     "doi",
+    "bibtex",
     "materials-science",
     "biotech",
     "pharma",
@@ -53,7 +56,7 @@ Discoveries = "https://newscience.ac/discoveries"
 Validation = "https://newscience.ac/validation"
 Documentation = "https://newscience.ac/biotech-event-data"
 Repository = "https://github.com/founden-bot/biotech-event-data"
-"JPM 2027 Catalysts" = "https://newscience.ac/jpm-healthcare-conference-2027/catalysts"
+"Validation Kit" = "https://github.com/founden-bot/ndi-blinded-validation-kit"
 "MCP Server" = "https://newscience.ac/mcp"
 
 [project.scripts]
