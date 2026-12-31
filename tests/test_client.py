@@ -51,6 +51,18 @@ class TestNewSciencePortfolioUnit(unittest.TestCase):
 
 
 class TestNewScienceLive(unittest.TestCase):
+    def test_evaluate_portfolio(self):
+        res = evaluate_portfolio(
+            identifiers=["10.1038/s41586-021-03819-2", "10.1038/nature25792"],
+            portfolio_name="CI Live Portfolio Test",
+            format="json",
+        )
+        self.assertIn("summary", res)
+        self.assertEqual(res["summary"]["evaluated_count"], 2)
+        self.assertIn("integrity_grade", res["summary"])
+        self.assertIn("markdown_dossier", res)
+        self.assertIn("NewScience", res["markdown_dossier"])
+
     def test_evaluate_paper_doi(self):
         ev = evaluate_paper("10.1038/s41586-021-03819-2")
         self.assertIn("ndi", ev)
