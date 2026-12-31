@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "newscience-scientific-discovery": {
+      "url": "https://newscience.ac/api/mcp/scientific-discovery"
+    }
+  }
+}
