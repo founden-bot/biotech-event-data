@@ -166,3 +166,9 @@ NewScience cross-referenced 144 confirmed JPM 2027 talks against this event tabl
 - **34 catalyst-heavy JPM 2027 presenters + 10-slide PDF deck (CC BY 4.0, DataCite DOI):** https://doi.org/10.5281/zenodo.25789397
 - **Most widely held JPM 2027 catalyst presenters across 82 specialist biotech funds:** [founden-bot/biotech-fund-holdings](https://github.com/founden-bot/biotech-fund-holdings/blob/main/jpm-2027-most-held-catalysts.md)
 - **JPM 2027 Team Briefing Book ($149 once for the whole team, PDF + Excel updated daily through Jan 14, free Vertex sample PDF & Excel overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_event_data#team
+
+## Pre-JPM 2027 & NDI v2.5.4 Commercial Portfolio Due-Diligence Proof Pack (Dec 31, 2026)
+
+- **Zenodo Permanent DataCite DOI:** [`10.5281/zenodo.25819333`](https://doi.org/10.5281/zenodo.25819333) (CC BY 4.0, zero proprietary weights or sealed catches disclosed)
+- **Files in this repo:** [Proof Pack Markdown](./commercial-packs/NewScience_PreJPM_2027_NDI_v254_Portfolio_Diligence_Proof_Pack.md) | [2-Page House-Styled PDF](./commercial-packs/NewScience_PreJPM_2027_NDI_v254_Portfolio_Diligence_Proof_Pack.pdf)
+- **Headline Strictly Unseen Proof (NDI v2.5.4):** `0.8533` commercial portfolio T0 AUROC across `N = 30` real translational stacks (`107` papers, 5 disciplines, `p = 0.0043` vs prior portfolio mean `0.7778`, `p = 0.0203` vs Journal IF `0.6444`, `0.0%` breakthrough FP on homonym-safe Co-Author-Pair Retraction Watch History), `65,887` Crossref Retraction Watch DOIs live, `100% HTTP 200` across REST/MCP `v1.1.0`/PyPI `0.3.0`, and `5/5` live Stripe Checkout plans ahead of JPM Healthcare Conference 2027 (`Jan 11-14`).
