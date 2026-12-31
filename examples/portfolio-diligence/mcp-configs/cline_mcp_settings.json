@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "newscience-scientific-discovery": {
+      "type": "streamableHttp",
+      "url": "https://newscience.ac/api/mcp/scientific-discovery",
+      "disabled": false,
+      "autoApprove": [
+        "evaluate_paper",
+        "evaluate_portfolio",
+        "search_discoveries",
+        "get_discovery_lineage"
+      ]
+    }
+  }
+}
