@@ -1,17 +1,34 @@
-# Biotech event data by stock ticker
+# NewScience Python SDK & Biotech Event Data
 
-## New in `newscience 0.2.0`: Live DOI/arXiv Paper Evaluation & 8-Discipline AI Discovery Lineage
+## New in `newscience 0.3.0`: Multi-Paper Portfolio Due-Diligence & Anti-Phantom Depth-1 Retraction Watch Auditing (NDI v2.5.3)
 
-Evaluate any scientific paper live with NewScience's NDI v2.4 horizon-aware engine (Day-0 structural forensics or Mature full-context mode) and search 246+ verified AI-accelerated discoveries across 8 scientific disciplines (Biology & Medicine, Materials & Chemistry, Physics & Fusion, Earth & Climate, Mathematics & Algorithms, Neuroscience, Astronomy & Astrophysics, Computer Systems):
+Evaluate any single paper or entire multi-paper portfolio (DOI lists, arXiv IDs, or BibTeX files) live with NewScience's **NDI v2.5.3** engine:
+- **Strictly unseen 8-discipline benchmark (`N = 261`):** `0.8599` OOS AUROC (`p < 0.0001`), `0.9054` on mature unretracted disputed claims via OpenCitations + Crossref + Europe PMC, and `0.8056` on strictly preprint-masked Day-0 papers.
+- **Anti-Phantom Depth-1 Retraction Watch Foundation Audit:** cross-checks outgoing Depth-1 references against **65,887 Crossref Retraction Watch DOIs** (`doi:10.13003/c23rw1d9`) while filtering out Crossref fuzzy-matching phantom mis-links (`0/423` breakthrough false positives, `12/12` true retracted/EoC foundation catches).
+- **360+ API-verified 5-layer discoveries** across 8 disciplines (Biology & Medicine, Materials & Chemistry, Physics & Fusion, Earth & Climate, Mathematics & Algorithms, Neuroscience, Astronomy & Astrophysics, Computer Systems).
 
 ```python
 import newscience
 
-# Evaluate any DOI or arXiv paper live (no API key required)
+# 1. Audit a multi-paper portfolio or BibTeX bibliography (JSON, Markdown, or CSV IC export)
+audit = newscience.evaluate_portfolio(
+    identifiers=["10.1038/s41586-021-03819-2", "10.1038/nature25792"],
+    portfolio_name="Q1 Diligence Screen",
+)
+print(audit["summary"]["integrity_grade"], audit["summary"]["critical_flags"])
+
+# Export an Investment Committee Markdown dossier directly
+md_dossier = newscience.evaluate_portfolio(
+    text=open("references.bib").read(),
+    portfolio_name="Biotech Target Bibliography",
+    format="markdown",
+)
+
+# 2. Evaluate any single DOI or arXiv paper live (no API key required)
 ev = newscience.evaluate_paper("10.1038/s41586-021-03819-2")
 print(ev["algorithm_version"], ev["ndi"]["horizon_mode"], ev["ndi"]["total_score"])
 
-# Search 8-discipline discoveries with 5-layer primary-source provenance
+# 3. Search 360+ 8-discipline discoveries with 5-layer primary-source provenance
 mat = newscience.discoveries(discipline="materials-chemistry", limit=5)
 ```
 
@@ -19,14 +36,15 @@ Or from the command line:
 
 ```bash
 pip install --upgrade newscience
+newscience portfolio 10.1038/s41586-021-03819-2 10.1038/nature25792 --format markdown
+newscience portfolio --bibtex references.bib --name "Series A Diligence" --format csv
 newscience evaluate 10.1038/s41586-021-03819-2
 newscience discoveries --discipline materials-chemistry --limit 5
 ```
 
-- Live web evaluator & registry: https://newscience.ac/discoveries
-- Pre-registered CC BY 4.0 blinded validation kit: https://newscience.ac/validation (Zenodo `doi:10.5281/zenodo.25804151`, OSF `doi:10.17605/OSF.IO/9ER4V`)
-- Streamable HTTP MCP server: `https://newscience.ac/api/mcp` and `https://newscience.ac/api/mcp/scientific-discovery`
-
+- Live web evaluator, Portfolio Audit tab & 360-discovery registry: https://newscience.ac/discoveries
+- Pre-registered CC BY 4.0 blinded validation kit & 3 vertical proof dossiers: https://newscience.ac/validation | https://github.com/founden-bot/ndi-blinded-validation-kit (Zenodo `doi:10.5281/zenodo.25804151`, OSF `doi:10.17605/OSF.IO/9ER4V`)
+- Streamable HTTP MCP servers: `https://newscience.ac/api/mcp` and `https://newscience.ac/api/mcp/scientific-discovery`
 ---
 
 
@@ -148,8 +166,3 @@ NewScience cross-referenced 144 confirmed JPM 2027 talks against this event tabl
 - **34 catalyst-heavy JPM 2027 presenters + 10-slide PDF deck (CC BY 4.0, DataCite DOI):** https://doi.org/10.5281/zenodo.25789397
 - **Most widely held JPM 2027 catalyst presenters across 82 specialist biotech funds:** [founden-bot/biotech-fund-holdings](https://github.com/founden-bot/biotech-fund-holdings/blob/main/jpm-2027-most-held-catalysts.md)
 - **JPM 2027 Team Briefing Book ($149 once for the whole team, PDF + Excel updated daily through Jan 14, free Vertex sample PDF & Excel overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_event_data#team
-## Official MCP Registry Servers (Live, Zero-Auth Streamable HTTP)
-
-- **`ac.newscience/scientific-discovery-evaluator`** (`v1.0.0`): `https://newscience.ac/api/mcp/scientific-discovery` (`evaluate_paper`, `search_discoveries`, `get_discovery_lineage`)
-- **`ac.newscience/clinical-evidence`** (`v1.15.0`): `https://newscience.ac/api/mcp` (47 clinical, FDA, JPM 2027, and cross-discipline scientific discovery tools)
-- **Pre-Registered 8-Discipline Blinded Validation Kit:** `doi:10.5281/zenodo.25804151`, `doi:10.17605/OSF.IO/9ER4V`, interactive workbench `https://newscience.ac/validation`
