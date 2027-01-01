@@ -6,6 +6,7 @@ Version 0.3.1 changes no code. It corrects the text that came with 0.3.0. That t
 
 - **One paper's claim:** AUROC 0.86 on 261 papers, none of them among the 219 the score was calibrated on. It reads what other scientists have since published about a claim. **It does not predict:** on 420 biomedical papers retracted in November and December 2026, next to 420 random papers and scored only on what was public on 31 October 2026, it reached 0.54. Publication counts reached 0.64 and one plain question to an AI model about the abstract reached 0.80.
 - **A set of papers:** AUROC 0.74 on 206 sets, no better at predicting than simple counts.
+- **The retraction check:** the text of 0.3.0 also said it raised no false alarms on 423 breakthrough papers (0 of 423) and caught 12 of 12 real cases. Please do not use those two figures either: they were counted on the same papers the filter was built on. Ordinary papers do get flags: 24 of 1,000 random biomedical papers cited work that was already retracted or under an expression of concern, and none of those 1,000 had been retracted.
 
 Use the scores as a reason to look closer at a paper, never as a forecast. Current figures: https://newscience.ac/validation
 
