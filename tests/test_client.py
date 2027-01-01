@@ -19,7 +19,7 @@ from newscience.cli import main as cli_main
 
 class TestNewSciencePortfolioUnit(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(__version__, "0.3.0")
+        self.assertEqual(__version__, "0.3.1")
 
     def test_portfolio_payload_and_formats(self):
         client = NewScience()
@@ -61,7 +61,7 @@ class TestNewScienceLive(unittest.TestCase):
         self.assertEqual(res["summary"]["evaluated_count"], 2)
         self.assertIn("integrity_grade", res["summary"])
         self.assertIn("markdown_dossier", res)
-        self.assertIn("NewScience", res["markdown_dossier"])
+        self.assertIn("CI Live Portfolio Test", res["markdown_dossier"])
 
     def test_evaluate_paper_doi(self):
         ev = evaluate_paper("10.1038/s41586-021-03819-2")

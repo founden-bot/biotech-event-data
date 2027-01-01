@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use the NewScience Python SDK, Streamable HTTP MCP server, or Portfolio Due-Diligence Cookbook, please cite it as below."
 title: "NewScience Python SDK, Streamable HTTP MCP & Scientific Portfolio Due-Diligence Cookbook"
-version: "0.3.0"
+version: "0.3.1"
 doi: "10.5281/zenodo.25818126"
-date-released: "2026-12-31"
+date-released: "2027-01-01"
 license: "MIT"
 url: "https://newscience.ac/discoveries"
 repository-code: "https://github.com/founden-bot/biotech-event-data"

@@ -10,7 +10,7 @@ import urllib.request
 from typing import Any, Dict, List, Optional
 
 DEFAULT_BASE_URL = "https://newscience.ac"
-USER_AGENT = "newscience-python/0.3.0 (+https://newscience.ac)"
+USER_AGENT = "newscience-python/0.3.1 (+https://newscience.ac)"
 
 
 class NewScienceError(RuntimeError):

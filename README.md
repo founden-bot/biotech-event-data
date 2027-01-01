@@ -1,10 +1,18 @@
 # NewScience Python SDK & Biotech Event Data
 
-## New in `newscience 0.3.0`: Multi-Paper Portfolio Due-Diligence & Anti-Phantom Depth-1 Retraction Watch Auditing (NDI v2.5.3)
+## New in `newscience 0.3.1`: corrected figures
 
-Evaluate any single paper or entire multi-paper portfolio (DOI lists, arXiv IDs, or BibTeX files) live with NewScience's **NDI v2.5.3** engine:
-- **Strictly unseen 8-discipline benchmark (`N = 261`):** `0.8599` OOS AUROC (`p < 0.0001`), `0.9054` on mature unretracted disputed claims via OpenCitations + Crossref + Europe PMC, and `0.8056` on strictly preprint-masked Day-0 papers.
-- **Anti-Phantom Depth-1 Retraction Watch Foundation Audit:** cross-checks outgoing Depth-1 references against **65,887 Crossref Retraction Watch DOIs** (`doi:10.13003/c23rw1d9`) while filtering out Crossref fuzzy-matching phantom mis-links (`0/423` breakthrough false positives, `12/12` true retracted/EoC foundation catches).
+Version 0.3.1 changes no code. It corrects the text that came with 0.3.0. That text gave three figures for how well our score sorts sound papers from disputed ones (AUROC `0.8599`, `0.9054` and `0.8056`, the last one described as working on the day a paper appears). Please do not use them. What holds after our test of 1 January 2027:
+
+- **One paper's claim:** AUROC 0.86 on 261 papers, none of them among the 219 the score was calibrated on. It reads what other scientists have since published about a claim. **It does not predict:** on 420 biomedical papers retracted in November and December 2026, next to 420 random papers and scored only on what was public on 31 October 2026, it reached 0.54. Publication counts reached 0.64 and one plain question to an AI model about the abstract reached 0.80.
+- **A set of papers:** AUROC 0.74 on 206 sets, no better at predicting than simple counts.
+
+Use the scores as a reason to look closer at a paper, never as a forecast. Current figures: https://newscience.ac/validation
+
+## Check a paper or a list of papers
+
+Read any single paper or a whole list (DOIs, arXiv IDs, or BibTeX files) live with NewScience's engine:
+- **Retraction check one step back:** looks up each paper's references in the public Crossref Retraction Watch list (`doi:10.13003/c23rw1d9`) and leaves out links Crossref matched wrongly.
 - **360+ API-verified 5-layer discoveries** across 8 disciplines (Biology & Medicine, Materials & Chemistry, Physics & Fusion, Earth & Climate, Mathematics & Algorithms, Neuroscience, Astronomy & Astrophysics, Computer Systems).
 
 ```python
@@ -43,7 +51,7 @@ newscience discoveries --discipline materials-chemistry --limit 5
 ```
 
 - Live web evaluator, Portfolio Audit tab & 360-discovery registry: https://newscience.ac/discoveries
-- Pre-registered CC BY 4.0 blinded validation kit & 3 vertical proof dossiers: https://newscience.ac/validation | https://github.com/founden-bot/ndi-blinded-validation-kit (Zenodo `doi:10.5281/zenodo.25804151`, OSF `doi:10.17605/OSF.IO/9ER4V`)
+- Pre-registered CC BY 4.0 blinded validation kit: https://newscience.ac/validation (Zenodo, newest version `doi:10.5281/zenodo.25804150`, OSF `doi:10.17605/OSF.IO/9ER4V`)
 - Streamable HTTP MCP servers: `https://newscience.ac/api/mcp` and `https://newscience.ac/api/mcp/scientific-discovery`
 ---
 
@@ -167,16 +175,6 @@ NewScience cross-referenced 144 confirmed JPM 2027 talks against this event tabl
 - **Most widely held JPM 2027 catalyst presenters across 82 specialist biotech funds:** [founden-bot/biotech-fund-holdings](https://github.com/founden-bot/biotech-fund-holdings/blob/main/jpm-2027-most-held-catalysts.md)
 - **JPM 2027 Team Briefing Book ($149 once for the whole team, PDF + Excel updated daily through Jan 14, free Vertex sample PDF & Excel overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_event_data#team
 
-## Pre-JPM 2027 & NDI v2.5.4 Commercial Portfolio Due-Diligence Proof Pack (Dec 31, 2026)
+## The December 2026 proof packs are withdrawn
 
-- **Zenodo Permanent DataCite DOI:** [`10.5281/zenodo.25823058`](https://doi.org/10.5281/zenodo.25823058) (CC BY 4.0, zero proprietary weights or sealed catches disclosed)
-- **Files in this repo:** [Proof Pack Markdown](./commercial-packs/NewScience_PreJPM_2027_NDI_v254_Portfolio_Diligence_Proof_Pack.md) | [2-Page House-Styled PDF](./commercial-packs/NewScience_PreJPM_2027_NDI_v254_Portfolio_Diligence_Proof_Pack.pdf)
-- **Headline Strictly Unseen Proof (NDI v2.5.4):** `0.8533` commercial portfolio T0 AUROC across `N = 30` real translational stacks (`107` papers, 5 disciplines, `p = 0.0043` vs prior portfolio mean `0.7778`, `p = 0.0203` vs Journal IF `0.6444`, `0.0%` breakthrough FP on homonym-safe Co-Author-Pair Retraction Watch History), `65,887` Crossref Retraction Watch DOIs live, `100% HTTP 200` across REST/MCP `v1.1.0`/PyPI `0.3.0`, and `5/5` live Stripe Checkout plans ahead of JPM Healthcare Conference 2027 (`Jan 11-14`).
-
-
-## Pre-JPM 2027 Clinical & 4-Domain Physical-Artifact Proof Pack (Dec 31, 2026)
-
-- **2-Page House-Styled Proof Pack:** [PDF](dossiers/NewScience_PreJPM_2027_Clinical_and_Physical_Artifact_Proof_Pack.pdf) | [Markdown](dossiers/NewScience_PreJPM_2027_Clinical_and_Physical_Artifact_Proof_Pack.md) | [Zenodo DOI 10.5281/zenodo.25826651](https://doi.org/10.5281/zenodo.25826651)
-- **Live Clinical Portfolio Verification (NDI v2.6.1 on newscience.ac):** `0.7622` Full T0 AUROC on `N=48` unseen non-retracted clinical portfolios (`p=0.0157`; `0/24` approved breakthrough FN; `0/66,038` Retraction Watch hits), paired with 144 confirmed JPM 2027 talks, 34 catalyst-heavy presenters, 117 FDA PDUFA dates, and 82 specialist 13F biotech funds.
-- **Newly Validated 4-Domain Physical-Artifact Verification (NDI v2.7 offline validation, entering server-only rollout):** `0.7529` Full T0 AUROC (`+0.1465` vs v2.6.1, `p<0.0001`; `0.7754` 4-domain LODO CV; `0.8237` physical-artifacts-only LODO CV) on `N=64` non-clinical portfolios (Structural Biology `0.984`, Open Genomics `0.922`, Materials `0.703`, Computational/Math/Earth `0.641`); `0.7406` pooled across `N=206` unseen portfolios (`0/103` breakthrough anchor-RW FP).
-- **Try Live (Zero Sign-Up):** [Portfolio Auditor](https://newscience.ac/discoveries?mode=portfolio&utm_source=github&utm_medium=readme&utm_campaign=biotech_event_data) | [JPM 2027 Team Briefing Book ($149)](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=readme&utm_campaign=biotech_event_data) | [21-Day Free Researcher Pro Trial](https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=biotech_event_data) | [10-Minute OSF Blind Audit (`NDI-BC-2026-01`)](https://newscience.ac/validation?utm_source=github&utm_medium=readme&utm_campaign=biotech_event_data)
+The proof packs of 31 December 2026 (`doi:10.5281/zenodo.25819333`, `doi:10.5281/zenodo.25823058`, `doi:10.5281/zenodo.25826651`) gave figures that did not hold up. They are replaced by [the corrected results of 1 January 2027](https://doi.org/10.5281/zenodo.25819332).
