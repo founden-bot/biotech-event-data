@@ -1,5 +1,7 @@
 # NewScience Python SDK & Biotech Event Data
 
+[![PROSP-CAT-27 Zenodo DOI](https://img.shields.io/badge/PROSP--CAT--27%20DOI-10.5281%2Fzenodo.25888904-blue)](https://doi.org/10.5281/zenodo.25888904)
+
 ## Pre-JPM 2027 Update (2 January 2027): Catalyst Risk Tiers, 100/100 A+ MCP, and Sealed Prospective Benchmark (`PROSP-CAT-27`)
 
 - **JPM 2027 Team Briefing Book (PDF + Excel, $149 one-time, no subscription):** 267 companies (156 announced talks + 111 prior presenters), 419 side events, 50 primary-source audited product claims across 41 presenters, and a new **Catalyst risk tiers** Excel tab separating **Elevated clinical-execution risk** (prior terminated Phase 2/3 trials on the same drug or FDAAA >12-month overdue unposted Phase 2/3 results) from **Disclosure / timing signals only**. Free Vertex sample PDF and Excel workbook: [https://newscience.ac/jpm-healthcare-conference-2027/briefing-book](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book)
