@@ -1,6 +1,7 @@
 # NewScience Python SDK & Biotech Event Data
 
 [![PROSP-CAT-27 Zenodo DOI](https://img.shields.io/badge/PROSP--CAT--27%20DOI-10.5281%2Fzenodo.25888904-blue)](https://doi.org/10.5281/zenodo.25888904)
+  - **PH23-CAT-27 (N = 380 zero-lookahead 2023-2026 Phase 2/3 readouts; 182 DEV / 198 sponsor-disjoint blind TEST):** Frozen execution model lifted blind TEST AUROC by `+0.0581` (`0.6040` vs `0.5459`, `p = 0.049`, `100%` positive LOCO/LOTO) and strict prior efficacy/safety drug termination hit `81.8%` blind TEST failure PPV (`77.8%` pooled, `p = 0.027`), while sponsor FDAAA overdue gaps were refuted on readouts (`51.6%` pooled PPV, `p = 0.239`). Live JPM Catalyst risk tiers apply each catalyst type's verified rule (`39` live Tier-1: `38` PDUFAs + `1` readout; `6` of `50` JPM products) while sealed T0 `PROSP-CAT-27` stays untouched. Free Vertex Excel/PDF sample & $149 Team Pack: https://newscience.ac/jpm-healthcare-conference-2027/briefing-book
 
 ## Pre-JPM 2027 Update (2 January 2027): Catalyst Risk Tiers, 100/100 A+ MCP, and Sealed Prospective Benchmark (`PROSP-CAT-27`)
 
