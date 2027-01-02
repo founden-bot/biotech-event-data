@@ -1,5 +1,21 @@
 # NewScience Python SDK & Biotech Event Data
 
+## Pre-JPM 2027 Update (2 January 2027): Catalyst Risk Tiers, 100/100 A+ MCP, and Sealed Prospective Benchmark (`PROSP-CAT-27`)
+
+- **JPM 2027 Team Briefing Book (PDF + Excel, $149 one-time, no subscription):** 267 companies (156 announced talks + 111 prior presenters), 419 side events, 50 primary-source audited product claims across 41 presenters, and a new **Catalyst risk tiers** Excel tab separating **Elevated clinical-execution risk** (prior terminated Phase 2/3 trials on the same drug or FDAAA >12-month overdue unposted Phase 2/3 results) from **Disclosure / timing signals only**. Free Vertex sample PDF and Excel workbook: [https://newscience.ac/jpm-healthcare-conference-2027/briefing-book](https://newscience.ac/jpm-healthcare-conference-2027/briefing-book)
+- **What survived our 2 January 2027 benchmarks (thin public proof; proprietary weights private):**
+  - **SEC-CAT-27 (N = 70 unseen SEC-filing 2027 catalysts):** Multi-registry diffing against EU-CTIS statutory protocols, ClinicalTrials.gov v2, FDA, and EMA held **0/26 (0.0%)** clean-control false alarms while catching **38/44 (86.4%, raw-record ablation)** and **44/44 (100.0%, 71/71 exact facts)** vs **5/44 (11.4%)** for offline frontier AI and **10/44 (22.7% at 3.8% FPR; 17/71 exact facts, 52.8% unsupported; 0/21 CT.gov slips, 0/6 EU-CTIS exclusions)** for the exact same frontier AI **with live web search** (`p = 7.45e-9 / 1.16e-10`).
+  - **PRED-CAT-27 (N = 122 zero-lookahead 2023-2026 FDA PDUFAs):** Strictly pre-decision terminated Phase 2/3 trials on the same drug flagged **14/61 CRLs vs 2/61 approvals (87.5% PPV, OR 8.79, p = 0.00222)**; pooled FDAAA >12-month overdue unposted results flagged **24/96 vs 12/96 (66.7% PPV, p = 0.041)**. Routine >=6-month timeline slips (`OR 1.00`), Cycle-2 prior CRL resubmissions (`OR 0.59`), and 3-month PDUFA extensions (`OR 0.72`) were disclosure/timing signals only.
+  - **PROSP-CAT-27 (Cryptographically Sealed Prospective 2027 Benchmark, N = 120 catalysts strictly after 2 Jan 2027):** Locked 83 upcoming FDA PDUFAs + 37 live-verified prospective Phase 2/3 readouts (`45` Tier-1 clinical-execution, `21` Tier-2 disclosure-only, `54` Clean) with frozen 2 Jan 2027 offline, live-web, and tiered frontier AI predictions (`cohort SHA-256: 38043d7b17a78ba6869b6ebf93a77df186cdc9350fb4180d6e41af89b937101e`, `predictions SHA-256: 4c605186b99db5a7f4855a5d43231884e39e10fc9417f3c7a4da139b944c8ae4`). At T0, live web search independently found only **9/45 (20.0%)** Tier-1 clinical-execution flags. Full public SHA-256 commitment: [PROSP_CAT27_COMMITMENT_2027_01_02.md](https://github.com/founden-bot/ndi-blinded-validation-kit/blob/main/PROSP_CAT27_COMMITMENT_2027_01_02.md).
+- **100/100 (A+) Streamable HTTP MCP Server (CORS enabled, zero auth):**
+  - Core server (19 tools, ~3,110 tokens/turn): `https://newscience.ac/api/mcp`
+  - Ultra-lean JPM 2027 sub-endpoint (3 tools, ~510 tokens/turn): `https://newscience.ac/api/mcp/jpm-2027`
+  - Scientific discovery & clinical verification sub-endpoint (6 tools, ~752 tokens/turn): `https://newscience.ac/api/mcp/scientific-discovery`
+- **1-Minute Blinded Evidence Audit (no account required):** Compare one blinded paper pair (Arm A vs Arm B) in 60 seconds at [https://newscience.ac/validation](https://newscience.ac/validation).
+
+---
+
+
 ## New in `newscience 0.3.1`: corrected figures
 
 Version 0.3.1 changes no code. It corrects the text that came with 0.3.0. That text gave three figures for how well our score sorts sound papers from disputed ones (AUROC `0.8599`, `0.9054` and `0.8056`, the last one described as working on the day a paper appears). Please do not use them. What holds after our test of 1 January 2027:
